@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 946" width="1000" height="946" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1000" height="946" fill="#fff"/>
+<text x="24" y="34" font-size="20" font-weight="700" fill="#191919">Speed</text>
+<text x="24" y="56" font-size="13" fill="#555">Medians, except timeouts. Aider doesn't stream, so it has no time to first token.</text>
+<rect x="830" y="22" width="12" height="12" rx="2" fill="#257de0"/><text x="848" y="33" font-size="13" fill="#191919">MacBook Air M4</text>
+<rect x="830" y="42" width="12" height="12" rx="2" fill="#f47230"/><text x="848" y="53" font-size="13" fill="#191919">RTX 4060 Ti PC</text>
+<text x="24" y="158.0" font-size="14" fill="#191919">qwen36</text>
+<text x="152" y="158.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="192.0" font-size="14" fill="#191919">qwen4</text>
+<text x="152" y="192.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="226.0" font-size="14" fill="#191919">inkling</text>
+<text x="152" y="226.0" font-size="12" fill="#888">Mac</text>
+<line x1="24" x2="976" y1="236" y2="236" stroke="#e2e2e2"/>
+<text x="24" y="260.0" font-size="14" fill="#191919">Qwen3.6 (Strata)</text>
+<text x="152" y="260.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="294.0" font-size="14" fill="#191919">Ornith-1.5-9B</text>
+<text x="152" y="294.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="328.0" font-size="14" fill="#191919">SERA-8B</text>
+<text x="152" y="328.0" font-size="12" fill="#888">PC</text>
+<text x="190" y="110" font-size="14" font-weight="600" fill="#191919">Wall time · HumanEval+</text>
+<text x="190" y="126" font-size="11.5" fill="#666">seconds per problem, lower is better</text>
+<line x1="190" x2="190" y1="136" y2="340" stroke="#bbb"/>
+<path d="M190 143h23.3a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-23.3z" fill="#257de0"><title>qwen36: 3.8 s</title></path>
+<text x="223.3" y="158" font-size="12.5" fill="#191919" font-weight="700">3.8 s</text>
+<path d="M190 177h50.6a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-50.6z" fill="#257de0"><title>qwen4: 7.6 s</title></path>
+<text x="250.6" y="192" font-size="12.5" fill="#191919">7.6 s</text>
+<path d="M190 211h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#257de0"><title>inkling: 22 s</title></path>
+<text x="354.0" y="226" font-size="12.5" fill="#191919">22 s</text>
+<path d="M190 245h46.3a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-46.3z" fill="#f47230"><title>Qwen3.6 (Strata): 7 s</title></path>
+<text x="246.3" y="260" font-size="12.5" fill="#191919">7 s</text>
+<path d="M190 279h66.4a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-66.4z" fill="#f47230"><title>Ornith-1.5-9B: 9.8 s</title></path>
+<text x="266.4" y="294" font-size="12.5" fill="#191919">9.8 s</text>
+<path d="M190 313h144.7a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-144.7z" fill="#f47230"><title>SERA-8B: 21 s</title></path>
+<text x="344.7" y="328" font-size="12.5" fill="#191919">21 s</text>
+<text x="460" y="110" font-size="14" font-weight="600" fill="#191919">Wall time · Aider</text>
+<text x="460" y="126" font-size="11.5" fill="#666">seconds per exercise, lower is better</text>
+<line x1="460" x2="460" y1="136" y2="340" stroke="#bbb"/>
+<path d="M460 143h62.6a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-62.6z" fill="#257de0"><title>qwen36: 280 s</title></path>
+<text x="532.6" y="158" font-size="12.5" fill="#191919" font-weight="700">280 s</text>
+<path d="M460 177h91.5a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-91.5z" fill="#257de0"><title>qwen4: 400 s</title></path>
+<text x="561.5" y="192" font-size="12.5" fill="#191919">400 s</text>
+<path d="M460 211h116.1a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-116.1z" fill="#257de0"><title>inkling: 504 s</title></path>
+<text x="586.1" y="226" font-size="12.5" fill="#191919">504 s</text>
+<path d="M460 245h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#f47230"><title>Qwen3.6 (Strata): 663 s</title></path>
+<text x="624.0" y="260" font-size="12.5" fill="#191919">663 s</text>
+<path d="M460 279h84.4a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-84.4z" fill="#f47230"><title>Ornith-1.5-9B: 371 s</title></path>
+<text x="554.4" y="294" font-size="12.5" fill="#191919">371 s</text>
+<text x="466" y="328" font-size="12" fill="#888">not reached</text>
+<text x="730" y="110" font-size="14" font-weight="600" fill="#191919">Wall time · OpenCode</text>
+<text x="730" y="126" font-size="11.5" fill="#666">seconds per agent task, lower is better</text>
+<line x1="730" x2="730" y1="136" y2="340" stroke="#bbb"/>
+<path d="M730 143h22.1a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-22.1z" fill="#257de0"><title>qwen36: 119 s</title></path>
+<text x="762.1" y="158" font-size="12.5" fill="#191919" font-weight="700">119 s</text>
+<path d="M730 177h84.7a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-84.7z" fill="#257de0"><title>qwen4: 405 s</title></path>
+<text x="824.7" y="192" font-size="12.5" fill="#191919">405 s</text>
+<path d="M730 211h96.8a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-96.8z" fill="#257de0"><title>inkling: 460 s</title></path>
+<text x="836.8" y="226" font-size="12.5" fill="#191919">460 s</text>
+<path d="M730 245h149.4a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-149.4z" fill="#f47230"><title>Qwen3.6 (Strata): 700 s</title></path>
+<text x="889.4" y="260" font-size="12.5" fill="#191919">700 s</text>
+<path d="M730 279h107.4a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-107.4z" fill="#f47230"><title>Ornith-1.5-9B: 508 s</title></path>
+<text x="847.4" y="294" font-size="12.5" fill="#191919">508 s</text>
+<path d="M730 313h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#f47230"><title>SERA-8B: 721 s</title></path>
+<text x="894.0" y="328" font-size="12.5" fill="#191919">721 s</text>
+<text x="24" y="442.0" font-size="14" fill="#191919">qwen36</text>
+<text x="152" y="442.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="476.0" font-size="14" fill="#191919">qwen4</text>
+<text x="152" y="476.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="510.0" font-size="14" fill="#191919">inkling</text>
+<text x="152" y="510.0" font-size="12" fill="#888">Mac</text>
+<line x1="24" x2="976" y1="520" y2="520" stroke="#e2e2e2"/>
+<text x="24" y="544.0" font-size="14" fill="#191919">Qwen3.6 (Strata)</text>
+<text x="152" y="544.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="578.0" font-size="14" fill="#191919">Ornith-1.5-9B</text>
+<text x="152" y="578.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="612.0" font-size="14" fill="#191919">SERA-8B</text>
+<text x="152" y="612.0" font-size="12" fill="#888">PC</text>
+<text x="190" y="394" font-size="14" font-weight="600" fill="#191919">Time to first token · HumanEval+</text>
+<text x="190" y="410" font-size="11.5" fill="#666">short prompts, lower is better</text>
+<line x1="190" x2="190" y1="420" y2="624" stroke="#bbb"/>
+<path d="M190 427h86.3a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-86.3z" fill="#257de0"><title>qwen36: 0.8 s</title></path>
+<text x="286.3" y="442" font-size="12.5" fill="#191919">0.8 s</text>
+<path d="M190 461h108.9a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-108.9z" fill="#257de0"><title>qwen4: 1.0 s</title></path>
+<text x="308.9" y="476" font-size="12.5" fill="#191919">1.0 s</text>
+<path d="M190 495h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#257de0"><title>inkling: 1.4 s</title></path>
+<text x="354.0" y="510" font-size="12.5" fill="#191919">1.4 s</text>
+<path d="M190 529h131.4a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-131.4z" fill="#f47230"><title>Qwen3.6 (Strata): 1.2 s</title></path>
+<text x="331.4" y="544" font-size="12.5" fill="#191919">1.2 s</text>
+<path d="M190 563h18.6a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-18.6z" fill="#f47230"><title>Ornith-1.5-9B: 0.2 s</title></path>
+<text x="218.6" y="578" font-size="12.5" fill="#191919" font-weight="700">0.2 s</text>
+<path d="M190 597h18.6a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-18.6z" fill="#f47230"><title>SERA-8B: 0.2 s</title></path>
+<text x="218.6" y="612" font-size="12.5" fill="#191919" font-weight="700">0.2 s</text>
+<text x="460" y="394" font-size="14" font-weight="600" fill="#191919">Time to first token · OpenCode</text>
+<text x="460" y="410" font-size="11.5" fill="#666">agent prompts, lower is better</text>
+<line x1="460" x2="460" y1="420" y2="624" stroke="#bbb"/>
+<path d="M460 427h27.2a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-27.2z" fill="#257de0"><title>qwen36: 1.5 s</title></path>
+<text x="497.2" y="442" font-size="12.5" fill="#191919">1.5 s</text>
+<path d="M460 461h43.8a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-43.8z" fill="#257de0"><title>qwen4: 2.3 s</title></path>
+<text x="513.8" y="476" font-size="12.5" fill="#191919">2.3 s</text>
+<path d="M460 495h87.5a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-87.5z" fill="#257de0"><title>inkling: 4.4 s</title></path>
+<text x="557.5" y="510" font-size="12.5" fill="#191919">4.4 s</text>
+<path d="M460 529h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#f47230"><title>Qwen3.6 (Strata): 7.6 s</title></path>
+<text x="624.0" y="544" font-size="12.5" fill="#191919">7.6 s</text>
+<path d="M460 563h6.4a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-6.4z" fill="#f47230"><title>Ornith-1.5-9B: 0.5 s</title></path>
+<text x="476.4" y="578" font-size="12.5" fill="#191919" font-weight="700">0.5 s</text>
+<path d="M460 597h6.4a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-6.4z" fill="#f47230"><title>SERA-8B: 0.5 s</title></path>
+<text x="476.4" y="612" font-size="12.5" fill="#191919" font-weight="700">0.5 s</text>
+<text x="730" y="394" font-size="14" font-weight="600" fill="#191919">OpenCode timeouts</text>
+<text x="730" y="410" font-size="11.5" fill="#666">tasks that hit 12 min, of 6, lower is better</text>
+<line x1="730" x2="730" y1="420" y2="624" stroke="#bbb"/>
+<text x="736.0" y="442" font-size="12.5" fill="#191919" font-weight="700">0</text>
+<path d="M730 461h22.3a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-22.3z" fill="#257de0"><title>qwen4: 1</title></path>
+<text x="762.3" y="476" font-size="12.5" fill="#191919">1</text>
+<path d="M730 495h22.3a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-22.3z" fill="#257de0"><title>inkling: 1</title></path>
+<text x="762.3" y="510" font-size="12.5" fill="#191919">1</text>
+<path d="M730 529h75.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-75.0z" fill="#f47230"><title>Qwen3.6 (Strata): 3</title></path>
+<text x="815.0" y="544" font-size="12.5" fill="#191919">3</text>
+<path d="M730 563h75.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-75.0z" fill="#f47230"><title>Ornith-1.5-9B: 3</title></path>
+<text x="815.0" y="578" font-size="12.5" fill="#191919">3</text>
+<path d="M730 597h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#f47230"><title>SERA-8B: 6</title></path>
+<text x="894.0" y="612" font-size="12.5" fill="#191919">6</text>
+<text x="24" y="726.0" font-size="14" fill="#191919">qwen36</text>
+<text x="152" y="726.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="760.0" font-size="14" fill="#191919">qwen4</text>
+<text x="152" y="760.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="794.0" font-size="14" fill="#191919">inkling</text>
+<text x="152" y="794.0" font-size="12" fill="#888">Mac</text>
+<line x1="24" x2="976" y1="804" y2="804" stroke="#e2e2e2"/>
+<text x="24" y="828.0" font-size="14" fill="#191919">Qwen3.6 (Strata)</text>
+<text x="152" y="828.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="862.0" font-size="14" fill="#191919">Ornith-1.5-9B</text>
+<text x="152" y="862.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="896.0" font-size="14" fill="#191919">SERA-8B</text>
+<text x="152" y="896.0" font-size="12" fill="#888">PC</text>
+<text x="190" y="678" font-size="14" font-weight="600" fill="#191919">Prompt processing</text>
+<text x="190" y="694" font-size="11.5" fill="#666">tok/s, Aider, higher is better</text>
+<line x1="190" x2="190" y1="704" y2="908" stroke="#bbb"/>
+<path d="M190 711h22.5a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-22.5z" fill="#257de0"><title>qwen36: 364</title></path>
+<text x="222.5" y="726" font-size="12.5" fill="#191919">364</text>
+<path d="M190 745h17.5a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-17.5z" fill="#257de0"><title>qwen4: 294</title></path>
+<text x="217.5" y="760" font-size="12.5" fill="#191919">294</text>
+<path d="M190 779h11.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-11.0z" fill="#257de0"><title>inkling: 206</title></path>
+<text x="211.0" y="794" font-size="12.5" fill="#191919">206</text>
+<path d="M190 813h4.3a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-4.3z" fill="#f47230"><title>Qwen3.6 (Strata): 113</title></path>
+<text x="204.3" y="828" font-size="12.5" fill="#191919">113</text>
+<path d="M190 847h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#f47230"><title>Ornith-1.5-9B: 2,167</title></path>
+<text x="354.0" y="862" font-size="12.5" fill="#191919" font-weight="700">2,167</text>
+<text x="196" y="896" font-size="12" fill="#888">not reached</text>
+<text x="460" y="678" font-size="14" font-weight="600" fill="#191919">Generation · OpenCode</text>
+<text x="460" y="694" font-size="11.5" fill="#666">tok/s, higher is better</text>
+<line x1="460" x2="460" y1="704" y2="908" stroke="#bbb"/>
+<path d="M460 711h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#257de0"><title>qwen36: 48</title></path>
+<text x="624.0" y="726" font-size="12.5" fill="#191919" font-weight="700">48</text>
+<path d="M460 745h117.6a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-117.6z" fill="#257de0"><title>qwen4: 37</title></path>
+<text x="587.6" y="760" font-size="12.5" fill="#191919">37</text>
+<path d="M460 779h80.2a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-80.2z" fill="#257de0"><title>inkling: 26</title></path>
+<text x="550.2" y="794" font-size="12.5" fill="#191919">26</text>
+<path d="M460 813h94.7a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-94.7z" fill="#f47230"><title>Qwen3.6 (Strata): 30</title></path>
+<text x="564.7" y="828" font-size="12.5" fill="#191919">30</text>
+<path d="M460 847h143.5a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-143.5z" fill="#f47230"><title>Ornith-1.5-9B: 45</title></path>
+<text x="613.5" y="862" font-size="12.5" fill="#191919">45</text>
+<path d="M460 881h36.6a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-36.6z" fill="#f47230"><title>SERA-8B: 12</title></path>
+<text x="506.6" y="896" font-size="12.5" fill="#191919">12</text>
+<text x="730" y="678" font-size="14" font-weight="600" fill="#191919">Generation · HumanEval+</text>
+<text x="730" y="694" font-size="11.5" fill="#666">tok/s, higher is better</text>
+<line x1="730" x2="730" y1="704" y2="908" stroke="#bbb"/>
+<path d="M730 711h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#257de0"><title>qwen36: 75</title></path>
+<text x="894.0" y="726" font-size="12.5" fill="#191919" font-weight="700">75</text>
+<path d="M730 745h114.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-114.0z" fill="#257de0"><title>qwen4: 56</title></path>
+<text x="854.0" y="760" font-size="12.5" fill="#191919">56</text>
+<path d="M730 779h67.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-67.0z" fill="#257de0"><title>inkling: 34</title></path>
+<text x="807.0" y="794" font-size="12.5" fill="#191919">34</text>
+<path d="M730 813h78.6a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-78.6z" fill="#f47230"><title>Qwen3.6 (Strata): 39</title></path>
+<text x="818.6" y="828" font-size="12.5" fill="#191919">39</text>
+<path d="M730 847h95.4a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-95.4z" fill="#f47230"><title>Ornith-1.5-9B: 47</title></path>
+<text x="835.4" y="862" font-size="12.5" fill="#191919">47</text>
+<path d="M730 881h36.9a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-36.9z" fill="#f47230"><title>SERA-8B: 19</title></path>
+<text x="776.9" y="896" font-size="12.5" fill="#191919">19</text>
+<text x="24" y="932" font-size="11.5" fill="#777">Bold = best in a column where better is clear. Samples: 164 HumanEval+, ≤ 12 Aider, 6 OpenCode tasks per setup.</text>
+</svg>

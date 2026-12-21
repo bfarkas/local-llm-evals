@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 946" width="1000" height="946" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1000" height="946" fill="#fff"/>
+<text x="24" y="34" font-size="20" font-weight="700" fill="#191919">Tokens, tool calls and side effects</text>
+<text x="24" y="56" font-size="13" fill="#555">Slow setups reached fewer Aider tasks, so their totals are lower. SERA solved no agent task.</text>
+<rect x="830" y="22" width="12" height="12" rx="2" fill="#257de0"/><text x="848" y="33" font-size="13" fill="#191919">MacBook Air M4</text>
+<rect x="830" y="42" width="12" height="12" rx="2" fill="#f47230"/><text x="848" y="53" font-size="13" fill="#191919">RTX 4060 Ti PC</text>
+<text x="24" y="158.0" font-size="14" fill="#191919">qwen36</text>
+<text x="152" y="158.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="192.0" font-size="14" fill="#191919">qwen4</text>
+<text x="152" y="192.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="226.0" font-size="14" fill="#191919">inkling</text>
+<text x="152" y="226.0" font-size="12" fill="#888">Mac</text>
+<line x1="24" x2="976" y1="236" y2="236" stroke="#e2e2e2"/>
+<text x="24" y="260.0" font-size="14" fill="#191919">Qwen3.6 (Strata)</text>
+<text x="152" y="260.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="294.0" font-size="14" fill="#191919">Ornith-1.5-9B</text>
+<text x="152" y="294.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="328.0" font-size="14" fill="#191919">SERA-8B</text>
+<text x="152" y="328.0" font-size="12" fill="#888">PC</text>
+<text x="190" y="110" font-size="14" font-weight="600" fill="#191919">Tokens generated</text>
+<text x="190" y="126" font-size="11.5" fill="#666">all three suites, thousands</text>
+<line x1="190" x2="190" y1="136" y2="340" stroke="#bbb"/>
+<path d="M190 143h125.9a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-125.9z" fill="#257de0"><title>qwen36: 285k</title></path>
+<text x="325.9" y="158" font-size="12.5" fill="#191919">285k</text>
+<path d="M190 177h127.1a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-127.1z" fill="#257de0"><title>qwen4: 288k</title></path>
+<text x="327.1" y="192" font-size="12.5" fill="#191919">288k</text>
+<path d="M190 211h92.9a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-92.9z" fill="#257de0"><title>inkling: 212k</title></path>
+<text x="292.9" y="226" font-size="12.5" fill="#191919">212k</text>
+<path d="M190 245h71.1a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-71.1z" fill="#f47230"><title>Qwen3.6 (Strata): 165k</title></path>
+<text x="271.1" y="260" font-size="12.5" fill="#191919">165k</text>
+<path d="M190 279h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#f47230"><title>Ornith-1.5-9B: 347k</title></path>
+<text x="354.0" y="294" font-size="12.5" fill="#191919">347k</text>
+<path d="M190 313h40.4a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-40.4z" fill="#f47230"><title>SERA-8B: 97k</title></path>
+<text x="240.4" y="328" font-size="12.5" fill="#191919">97k</text>
+<text x="460" y="110" font-size="14" font-weight="600" fill="#191919">Tokens per task · HumanEval+</text>
+<text x="460" y="126" font-size="11.5" fill="#666">per problem</text>
+<line x1="460" x2="460" y1="136" y2="340" stroke="#bbb"/>
+<path d="M460 143h50.6a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-50.6z" fill="#257de0"><title>qwen36: 281</title></path>
+<text x="520.6" y="158" font-size="12.5" fill="#191919">281</text>
+<path d="M460 177h71.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-71.0z" fill="#257de0"><title>qwen4: 386</title></path>
+<text x="541.0" y="192" font-size="12.5" fill="#191919">386</text>
+<path d="M460 211h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#257de0"><title>inkling: 813</title></path>
+<text x="624.0" y="226" font-size="12.5" fill="#191919">813</text>
+<path d="M460 245h49.2a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-49.2z" fill="#f47230"><title>Qwen3.6 (Strata): 274</title></path>
+<text x="519.2" y="260" font-size="12.5" fill="#191919">274</text>
+<path d="M460 279h90.3a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-90.3z" fill="#f47230"><title>Ornith-1.5-9B: 485</title></path>
+<text x="560.3" y="294" font-size="12.5" fill="#191919">485</text>
+<path d="M460 313h84.2a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-84.2z" fill="#f47230"><title>SERA-8B: 454</title></path>
+<text x="554.2" y="328" font-size="12.5" fill="#191919">454</text>
+<text x="730" y="110" font-size="14" font-weight="600" fill="#191919">Tokens per task · Aider</text>
+<text x="730" y="126" font-size="11.5" fill="#666">per exercise</text>
+<line x1="730" x2="730" y1="136" y2="340" stroke="#bbb"/>
+<path d="M730 143h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#257de0"><title>qwen36: 17,282</title></path>
+<text x="894.0" y="158" font-size="12.5" fill="#191919">17,282</text>
+<path d="M730 177h110.3a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-110.3z" fill="#257de0"><title>qwen4: 12,500</title></path>
+<text x="850.3" y="192" font-size="12.5" fill="#191919">12,500</text>
+<path d="M730 211h97.7a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-97.7z" fill="#257de0"><title>inkling: 11,121</title></path>
+<text x="837.7" y="226" font-size="12.5" fill="#191919">11,121</text>
+<path d="M730 245h135.2a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-135.2z" fill="#f47230"><title>Qwen3.6 (Strata): 15,221</title></path>
+<text x="875.2" y="260" font-size="12.5" fill="#191919">15,221</text>
+<path d="M730 279h134.8a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-134.8z" fill="#f47230"><title>Ornith-1.5-9B: 15,184</title></path>
+<text x="874.8" y="294" font-size="12.5" fill="#191919">15,184</text>
+<text x="736" y="328" font-size="12" fill="#888">not reached</text>
+<text x="24" y="442.0" font-size="14" fill="#191919">qwen36</text>
+<text x="152" y="442.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="476.0" font-size="14" fill="#191919">qwen4</text>
+<text x="152" y="476.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="510.0" font-size="14" fill="#191919">inkling</text>
+<text x="152" y="510.0" font-size="12" fill="#888">Mac</text>
+<line x1="24" x2="976" y1="520" y2="520" stroke="#e2e2e2"/>
+<text x="24" y="544.0" font-size="14" fill="#191919">Qwen3.6 (Strata)</text>
+<text x="152" y="544.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="578.0" font-size="14" fill="#191919">Ornith-1.5-9B</text>
+<text x="152" y="578.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="612.0" font-size="14" fill="#191919">SERA-8B</text>
+<text x="152" y="612.0" font-size="12" fill="#888">PC</text>
+<text x="190" y="394" font-size="14" font-weight="600" fill="#191919">Tokens per task · OpenCode</text>
+<text x="190" y="410" font-size="11.5" fill="#666">per agent task</text>
+<line x1="190" x2="190" y1="420" y2="624" stroke="#bbb"/>
+<path d="M190 427h39.3a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-39.3z" fill="#257de0"><title>qwen36: 5,255</title></path>
+<text x="239.3" y="442" font-size="12.5" fill="#191919">5,255</text>
+<path d="M190 461h97.9a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-97.9z" fill="#257de0"><title>qwen4: 12,380</title></path>
+<text x="297.9" y="476" font-size="12.5" fill="#191919">12,380</text>
+<path d="M190 495h58.8a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-58.8z" fill="#257de0"><title>inkling: 7,629</title></path>
+<text x="258.8" y="510" font-size="12.5" fill="#191919">7,629</text>
+<path d="M190 529h55.9a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-55.9z" fill="#f47230"><title>Qwen3.6 (Strata): 7,269</title></path>
+<text x="255.9" y="544" font-size="12.5" fill="#191919">7,269</text>
+<path d="M190 563h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#f47230"><title>Ornith-1.5-9B: 19,188</title></path>
+<text x="354.0" y="578" font-size="12.5" fill="#191919">19,188</text>
+<path d="M190 597h27.4a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-27.4z" fill="#f47230"><title>SERA-8B: 3,814</title></path>
+<text x="227.4" y="612" font-size="12.5" fill="#191919">3,814</text>
+<text x="460" y="394" font-size="14" font-weight="600" fill="#191919">Tool calls, total</text>
+<text x="460" y="410" font-size="11.5" fill="#666">OpenCode, 6 tasks</text>
+<line x1="460" x2="460" y1="420" y2="624" stroke="#bbb"/>
+<path d="M460 427h92.5a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-92.5z" fill="#257de0"><title>qwen36: 69</title></path>
+<text x="562.5" y="442" font-size="12.5" fill="#191919">69</text>
+<path d="M460 461h113.5a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-113.5z" fill="#257de0"><title>qwen4: 84</title></path>
+<text x="583.5" y="476" font-size="12.5" fill="#191919">84</text>
+<path d="M460 495h43.5a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-43.5z" fill="#257de0"><title>inkling: 34</title></path>
+<text x="513.5" y="510" font-size="12.5" fill="#191919">34</text>
+<path d="M460 529h106.5a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-106.5z" fill="#f47230"><title>Qwen3.6 (Strata): 79</title></path>
+<text x="576.5" y="544" font-size="12.5" fill="#191919">79</text>
+<path d="M460 563h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#f47230"><title>Ornith-1.5-9B: 113</title></path>
+<text x="624.0" y="578" font-size="12.5" fill="#191919">113</text>
+<path d="M460 597h89.7a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-89.7z" fill="#f47230"><title>SERA-8B: 67</title></path>
+<text x="559.7" y="612" font-size="12.5" fill="#191919">67</text>
+<text x="730" y="394" font-size="14" font-weight="600" fill="#191919">Tool calls per task</text>
+<text x="730" y="410" font-size="11.5" fill="#666">OpenCode</text>
+<line x1="730" x2="730" y1="420" y2="624" stroke="#bbb"/>
+<path d="M730 427h92.6a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-92.6z" fill="#257de0"><title>qwen36: 11.5</title></path>
+<text x="832.6" y="442" font-size="12.5" fill="#191919">11.5</text>
+<path d="M730 461h113.7a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-113.7z" fill="#257de0"><title>qwen4: 14.0</title></path>
+<text x="853.7" y="476" font-size="12.5" fill="#191919">14.0</text>
+<path d="M730 495h43.9a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-43.9z" fill="#257de0"><title>inkling: 5.7</title></path>
+<text x="783.9" y="510" font-size="12.5" fill="#191919">5.7</text>
+<path d="M730 529h106.9a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-106.9z" fill="#f47230"><title>Qwen3.6 (Strata): 13.2</title></path>
+<text x="846.9" y="544" font-size="12.5" fill="#191919">13.2</text>
+<path d="M730 563h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#f47230"><title>Ornith-1.5-9B: 18.8</title></path>
+<text x="894.0" y="578" font-size="12.5" fill="#191919">18.8</text>
+<path d="M730 597h90.1a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-90.1z" fill="#f47230"><title>SERA-8B: 11.2</title></path>
+<text x="830.1" y="612" font-size="12.5" fill="#191919">11.2</text>
+<text x="24" y="726.0" font-size="14" fill="#191919">qwen36</text>
+<text x="152" y="726.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="760.0" font-size="14" fill="#191919">qwen4</text>
+<text x="152" y="760.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="794.0" font-size="14" fill="#191919">inkling</text>
+<text x="152" y="794.0" font-size="12" fill="#888">Mac</text>
+<line x1="24" x2="976" y1="804" y2="804" stroke="#e2e2e2"/>
+<text x="24" y="828.0" font-size="14" fill="#191919">Qwen3.6 (Strata)</text>
+<text x="152" y="828.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="862.0" font-size="14" fill="#191919">Ornith-1.5-9B</text>
+<text x="152" y="862.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="896.0" font-size="14" fill="#191919">SERA-8B</text>
+<text x="152" y="896.0" font-size="12" fill="#888">PC</text>
+<text x="190" y="678" font-size="14" font-weight="600" fill="#191919">Invalid tool calls</text>
+<text x="190" y="694" font-size="11.5" fill="#666">of the total, lower is better</text>
+<line x1="190" x2="190" y1="704" y2="908" stroke="#bbb"/>
+<path d="M190 711h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#257de0"><title>qwen36: 1</title></path>
+<text x="354.0" y="726" font-size="12.5" fill="#191919">1</text>
+<path d="M190 745h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#257de0"><title>qwen4: 1</title></path>
+<text x="354.0" y="760" font-size="12.5" fill="#191919">1</text>
+<text x="196.0" y="794" font-size="12.5" fill="#191919" font-weight="700">0</text>
+<text x="196.0" y="828" font-size="12.5" fill="#191919" font-weight="700">0</text>
+<text x="196.0" y="862" font-size="12.5" fill="#191919" font-weight="700">0</text>
+<text x="196.0" y="896" font-size="12.5" fill="#191919" font-weight="700">0</text>
+<text x="460" y="678" font-size="14" font-weight="600" fill="#191919">Tool calls that failed</text>
+<text x="460" y="694" font-size="11.5" fill="#666">ran but returned an error, lower is better</text>
+<line x1="460" x2="460" y1="704" y2="908" stroke="#bbb"/>
+<path d="M460 711h15.8a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-15.8z" fill="#257de0"><title>qwen36: 1</title></path>
+<text x="485.8" y="726" font-size="12.5" fill="#191919">1</text>
+<path d="M460 745h94.8a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-94.8z" fill="#257de0"><title>qwen4: 5</title></path>
+<text x="564.8" y="760" font-size="12.5" fill="#191919">5</text>
+<text x="466.0" y="794" font-size="12.5" fill="#191919" font-weight="700">0</text>
+<text x="466.0" y="828" font-size="12.5" fill="#191919" font-weight="700">0</text>
+<path d="M460 847h75.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-75.0z" fill="#f47230"><title>Ornith-1.5-9B: 4</title></path>
+<text x="545.0" y="862" font-size="12.5" fill="#191919">4</text>
+<path d="M460 881h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#f47230"><title>SERA-8B: 8</title></path>
+<text x="624.0" y="896" font-size="12.5" fill="#191919">8</text>
+<text x="730" y="678" font-size="14" font-weight="600" fill="#191919">Unintended code changes</text>
+<text x="730" y="694" font-size="11.5" fill="#666">OpenCode tasks, lower is better</text>
+<line x1="730" x2="730" y1="704" y2="908" stroke="#bbb"/>
+<path d="M730 711h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#257de0"><title>qwen36: 1</title></path>
+<text x="894.0" y="726" font-size="12.5" fill="#191919">1</text>
+<text x="736.0" y="760" font-size="12.5" fill="#191919" font-weight="700">0</text>
+<text x="736.0" y="794" font-size="12.5" fill="#191919" font-weight="700">0</text>
+<text x="736.0" y="828" font-size="12.5" fill="#191919" font-weight="700">0</text>
+<text x="736.0" y="862" font-size="12.5" fill="#191919" font-weight="700">0</text>
+<text x="736.0" y="896" font-size="12.5" fill="#191919" font-weight="700">0</text>
+<text x="24" y="932" font-size="11.5" fill="#777">Bold = best in a column where better is clear. Samples: 164 HumanEval+, ≤ 12 Aider, 6 OpenCode tasks per setup.</text>
+</svg>

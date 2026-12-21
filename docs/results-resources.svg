@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 946" width="1000" height="946" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1000" height="946" fill="#fff"/>
+<text x="24" y="34" font-size="20" font-weight="700" fill="#191919">Memory and energy</text>
+<text x="24" y="56" font-size="13" fill="#555">Peaks over the whole run. PC energy is GPU only (no CPU reading on Windows); Mac energy is the whole machine.</text>
+<rect x="830" y="22" width="12" height="12" rx="2" fill="#257de0"/><text x="848" y="33" font-size="13" fill="#191919">MacBook Air M4</text>
+<rect x="830" y="42" width="12" height="12" rx="2" fill="#f47230"/><text x="848" y="53" font-size="13" fill="#191919">RTX 4060 Ti PC</text>
+<text x="24" y="158.0" font-size="14" fill="#191919">qwen36</text>
+<text x="152" y="158.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="192.0" font-size="14" fill="#191919">qwen4</text>
+<text x="152" y="192.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="226.0" font-size="14" fill="#191919">inkling</text>
+<text x="152" y="226.0" font-size="12" fill="#888">Mac</text>
+<line x1="24" x2="976" y1="236" y2="236" stroke="#e2e2e2"/>
+<text x="24" y="260.0" font-size="14" fill="#191919">Qwen3.6 (Strata)</text>
+<text x="152" y="260.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="294.0" font-size="14" fill="#191919">Ornith-1.5-9B</text>
+<text x="152" y="294.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="328.0" font-size="14" fill="#191919">SERA-8B</text>
+<text x="152" y="328.0" font-size="12" fill="#888">PC</text>
+<text x="190" y="110" font-size="14" font-weight="600" fill="#191919">Peak RAM</text>
+<text x="190" y="126" font-size="11.5" fill="#666">model server process, GB</text>
+<line x1="190" x2="190" y1="136" y2="340" stroke="#bbb"/>
+<path d="M190 143h143.6a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-143.6z" fill="#257de0"><title>qwen36: 14.3 GB</title></path>
+<text x="343.6" y="158" font-size="12.5" fill="#191919">14.3 GB</text>
+<path d="M190 177h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#257de0"><title>qwen4: 15.3 GB</title></path>
+<text x="354.0" y="192" font-size="12.5" fill="#191919">15.3 GB</text>
+<path d="M190 211h143.3a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-143.3z" fill="#257de0"><title>inkling: 14.3 GB</title></path>
+<text x="343.3" y="226" font-size="12.5" fill="#191919">14.3 GB</text>
+<path d="M190 245h115.6a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-115.6z" fill="#f47230"><title>Qwen3.6 (Strata): 11.6 GB</title></path>
+<text x="315.6" y="260" font-size="12.5" fill="#191919">11.6 GB</text>
+<path d="M190 279h70.4a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-70.4z" fill="#f47230"><title>Ornith-1.5-9B: 7.2 GB</title></path>
+<text x="270.4" y="294" font-size="12.5" fill="#191919">7.2 GB</text>
+<path d="M190 313h54.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-54.0z" fill="#f47230"><title>SERA-8B: 5.6 GB</title></path>
+<text x="254.0" y="328" font-size="12.5" fill="#191919">5.6 GB</text>
+<text x="460" y="110" font-size="14" font-weight="600" fill="#191919">Peak VRAM</text>
+<text x="460" y="126" font-size="11.5" fill="#666">GPU memory, GB</text>
+<line x1="460" x2="460" y1="136" y2="340" stroke="#bbb"/>
+<text x="466" y="158" font-size="12" fill="#888">unified memory</text>
+<text x="466" y="192" font-size="12" fill="#888">unified memory</text>
+<text x="466" y="226" font-size="12" fill="#888">unified memory</text>
+<path d="M460 245h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#f47230"><title>Qwen3.6 (Strata): 7.0 GB</title></path>
+<text x="624.0" y="260" font-size="12.5" fill="#191919">7.0 GB</text>
+<path d="M460 279h138.3a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-138.3z" fill="#f47230"><title>Ornith-1.5-9B: 6.3 GB</title></path>
+<text x="608.3" y="294" font-size="12.5" fill="#191919">6.3 GB</text>
+<path d="M460 313h145.6a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-145.6z" fill="#f47230"><title>SERA-8B: 6.6 GB</title></path>
+<text x="615.6" y="328" font-size="12.5" fill="#191919">6.6 GB</text>
+<text x="730" y="110" font-size="14" font-weight="600" fill="#191919">Peak system RAM</text>
+<text x="730" y="126" font-size="11.5" fill="#666">whole PC, 16 GB installed</text>
+<line x1="730" x2="730" y1="136" y2="340" stroke="#bbb"/>
+<text x="736" y="158" font-size="12" fill="#888">not measured</text>
+<text x="736" y="192" font-size="12" fill="#888">not measured</text>
+<text x="736" y="226" font-size="12" fill="#888">not measured</text>
+<path d="M730 245h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#f47230"><title>Qwen3.6 (Strata): 15.6 GB</title></path>
+<text x="894.0" y="260" font-size="12.5" fill="#191919">15.6 GB</text>
+<path d="M730 279h110.3a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-110.3z" fill="#f47230"><title>Ornith-1.5-9B: 11.3 GB</title></path>
+<text x="850.3" y="294" font-size="12.5" fill="#191919">11.3 GB</text>
+<path d="M730 313h99.2a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-99.2z" fill="#f47230"><title>SERA-8B: 10.2 GB</title></path>
+<text x="839.2" y="328" font-size="12.5" fill="#191919">10.2 GB</text>
+<text x="24" y="442.0" font-size="14" fill="#191919">qwen36</text>
+<text x="152" y="442.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="476.0" font-size="14" fill="#191919">qwen4</text>
+<text x="152" y="476.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="510.0" font-size="14" fill="#191919">inkling</text>
+<text x="152" y="510.0" font-size="12" fill="#888">Mac</text>
+<line x1="24" x2="976" y1="520" y2="520" stroke="#e2e2e2"/>
+<text x="24" y="544.0" font-size="14" fill="#191919">Qwen3.6 (Strata)</text>
+<text x="152" y="544.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="578.0" font-size="14" fill="#191919">Ornith-1.5-9B</text>
+<text x="152" y="578.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="612.0" font-size="14" fill="#191919">SERA-8B</text>
+<text x="152" y="612.0" font-size="12" fill="#888">PC</text>
+<text x="190" y="394" font-size="14" font-weight="600" fill="#191919">Swap growth</text>
+<text x="190" y="410" font-size="11.5" fill="#666">during the run</text>
+<line x1="190" x2="190" y1="420" y2="624" stroke="#bbb"/>
+<text x="196.0" y="442" font-size="12.5" fill="#191919">0 MB</text>
+<path d="M190 461h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#257de0"><title>qwen4: 392 MB</title></path>
+<text x="354.0" y="476" font-size="12.5" fill="#191919">392 MB</text>
+<text x="196.0" y="510" font-size="12.5" fill="#191919">0 MB</text>
+<text x="196" y="544" font-size="12" fill="#888">not measured</text>
+<text x="196" y="578" font-size="12" fill="#888">not measured</text>
+<text x="196" y="612" font-size="12" fill="#888">not measured</text>
+<text x="460" y="394" font-size="14" font-weight="600" fill="#191919">Energy per solved task · HumanEval+</text>
+<text x="460" y="410" font-size="11.5" fill="#666">Wh, lower is better</text>
+<line x1="460" x2="460" y1="420" y2="624" stroke="#bbb"/>
+<path d="M460 427h6.2a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-6.2z" fill="#257de0"><title>qwen36: 0.03 Wh</title></path>
+<text x="476.2" y="442" font-size="12.5" fill="#191919" font-weight="700">0.03 Wh</text>
+<path d="M460 461h11.5a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-11.5z" fill="#257de0"><title>qwen4: 0.04 Wh</title></path>
+<text x="481.5" y="476" font-size="12.5" fill="#191919">0.04 Wh</text>
+<path d="M460 495h44.9a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-44.9z" fill="#257de0"><title>inkling: 0.14 Wh</title></path>
+<text x="514.9" y="510" font-size="12.5" fill="#191919">0.14 Wh</text>
+<path d="M460 529h51.2a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-51.2z" fill="#f47230"><title>Qwen3.6 (Strata): 0.16 Wh</title></path>
+<text x="521.2" y="544" font-size="12.5" fill="#191919">0.16 Wh</text>
+<path d="M460 563h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#f47230"><title>Ornith-1.5-9B: 0.45 Wh</title></path>
+<text x="624.0" y="578" font-size="12.5" fill="#191919">0.45 Wh</text>
+<path d="M460 597h126.9a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-126.9z" fill="#f47230"><title>SERA-8B: 0.37 Wh</title></path>
+<text x="596.9" y="612" font-size="12.5" fill="#191919">0.37 Wh</text>
+<text x="730" y="394" font-size="14" font-weight="600" fill="#191919">Energy per solved task · Aider</text>
+<text x="730" y="410" font-size="11.5" fill="#666">Wh, lower is better</text>
+<line x1="730" x2="730" y1="420" y2="624" stroke="#bbb"/>
+<path d="M730 427h14.2a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-14.2z" fill="#257de0"><title>qwen36: 4.4 Wh</title></path>
+<text x="754.2" y="442" font-size="12.5" fill="#191919" font-weight="700">4.4 Wh</text>
+<path d="M730 461h26.2a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-26.2z" fill="#257de0"><title>qwen4: 7.3 Wh</title></path>
+<text x="766.2" y="476" font-size="12.5" fill="#191919">7.3 Wh</text>
+<text x="736" y="510" font-size="12" fill="#888">no solved task</text>
+<path d="M730 529h91.3a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-91.3z" fill="#f47230"><title>Qwen3.6 (Strata): 23.0 Wh</title></path>
+<text x="831.3" y="544" font-size="12.5" fill="#191919">23.0 Wh</text>
+<path d="M730 563h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#f47230"><title>Ornith-1.5-9B: 38.2 Wh</title></path>
+<text x="894.0" y="578" font-size="12.5" fill="#191919">38.2 Wh</text>
+<text x="736" y="612" font-size="12" fill="#888">no solved task</text>
+<text x="24" y="726.0" font-size="14" fill="#191919">qwen36</text>
+<text x="152" y="726.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="760.0" font-size="14" fill="#191919">qwen4</text>
+<text x="152" y="760.0" font-size="12" fill="#888">Mac</text>
+<text x="24" y="794.0" font-size="14" fill="#191919">inkling</text>
+<text x="152" y="794.0" font-size="12" fill="#888">Mac</text>
+<line x1="24" x2="976" y1="804" y2="804" stroke="#e2e2e2"/>
+<text x="24" y="828.0" font-size="14" fill="#191919">Qwen3.6 (Strata)</text>
+<text x="152" y="828.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="862.0" font-size="14" fill="#191919">Ornith-1.5-9B</text>
+<text x="152" y="862.0" font-size="12" fill="#888">PC</text>
+<text x="24" y="896.0" font-size="14" fill="#191919">SERA-8B</text>
+<text x="152" y="896.0" font-size="12" fill="#888">PC</text>
+<text x="190" y="678" font-size="14" font-weight="600" fill="#191919">Energy per solved task · OpenCode</text>
+<text x="190" y="694" font-size="11.5" fill="#666">Wh, lower is better</text>
+<line x1="190" x2="190" y1="704" y2="908" stroke="#bbb"/>
+<rect x="190" y="711" width="3" height="20" fill="#257de0"/>
+<text x="199.0" y="726" font-size="12.5" fill="#191919" font-weight="700">0.7 Wh</text>
+<path d="M190 745h11.2a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-11.2z" fill="#257de0"><title>qwen4: 3.0 Wh</title></path>
+<text x="211.2" y="760" font-size="12.5" fill="#191919">3.0 Wh</text>
+<path d="M190 779h8.4a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-8.4z" fill="#257de0"><title>inkling: 2.5 Wh</title></path>
+<text x="208.4" y="794" font-size="12.5" fill="#191919">2.5 Wh</text>
+<path d="M190 813h55.4a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-55.4z" fill="#f47230"><title>Qwen3.6 (Strata): 11.7 Wh</title></path>
+<text x="255.4" y="828" font-size="12.5" fill="#191919">11.7 Wh</text>
+<path d="M190 847h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#f47230"><title>Ornith-1.5-9B: 31.2 Wh</title></path>
+<text x="354.0" y="862" font-size="12.5" fill="#191919">31.2 Wh</text>
+<text x="196" y="896" font-size="12" fill="#888">no solved task</text>
+<text x="460" y="678" font-size="14" font-weight="600" fill="#191919">Energy, whole run</text>
+<text x="460" y="694" font-size="11.5" fill="#666">all suites, Wh</text>
+<line x1="460" x2="460" y1="704" y2="908" stroke="#bbb"/>
+<path d="M460 711h11.8a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-11.8z" fill="#257de0"><title>qwen36: 27 Wh</title></path>
+<text x="481.8" y="726" font-size="12.5" fill="#191919">27 Wh</text>
+<path d="M460 745h20.1a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-20.1z" fill="#257de0"><title>qwen4: 41 Wh</title></path>
+<text x="490.1" y="760" font-size="12.5" fill="#191919">41 Wh</text>
+<path d="M460 779h19.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-19.0z" fill="#257de0"><title>inkling: 39 Wh</title></path>
+<text x="489.0" y="794" font-size="12.5" fill="#191919">39 Wh</text>
+<path d="M460 813h65.5a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-65.5z" fill="#f47230"><title>Qwen3.6 (Strata): 117 Wh</title></path>
+<text x="535.5" y="828" font-size="12.5" fill="#191919">117 Wh</text>
+<path d="M460 847h154.0a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-154.0z" fill="#f47230"><title>Ornith-1.5-9B: 265 Wh</title></path>
+<text x="624.0" y="862" font-size="12.5" fill="#191919">265 Wh</text>
+<path d="M460 881h70.4a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-70.4z" fill="#f47230"><title>SERA-8B: 125 Wh</title></path>
+<text x="540.4" y="896" font-size="12.5" fill="#191919">125 Wh</text>
+<text x="24" y="932" font-size="11.5" fill="#777">Bold = best in a column where better is clear. Samples: 164 HumanEval+, ≤ 12 Aider, 6 OpenCode tasks per setup.</text>
+</svg>

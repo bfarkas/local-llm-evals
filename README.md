@@ -9,6 +9,8 @@ Three suites, all graded by tests:
 - a 12-exercise sample of [Aider's Polyglot benchmark](https://aider.chat/docs/leaderboards/)
 - 6 Polyglot exercises solved as real agent runs in [OpenCode](https://opencode.ai)
 
+![How the benchmark runs: bench.py on the Mac drives three suites in Docker; two measuring proxies forward requests to Splash on the Mac and to llama.cpp or Strata on the PC; a monitor records power and memory](docs/setup.svg)
+
 ## Setups
 
 | Setup | Hardware | Model and quant | Engine, context |
@@ -23,6 +25,14 @@ Three suites, all graded by tests:
 Only one model ran per machine at a time. The Mac and PC runs ran in parallel; all grading ran in Docker on the Mac.
 
 ## Results
+
+![Task success per setup: HumanEval+, HumanEval, Aider and OpenCode](docs/results-success.svg)
+
+![Speed per setup: wall time, time to first token, timeouts, prompt processing and generation](docs/results-speed.svg)
+
+![Tokens, tool calls, invalid and failed tool calls, and unintended code changes per setup](docs/results-agent.svg)
+
+![Memory and energy per setup: RAM, VRAM, swap, and energy per solved task](docs/results-resources.svg)
 
 One overnight run of six setups. Model-written code only runs inside Docker (Colima) on the Mac.
 
@@ -54,12 +64,12 @@ qwen4 is close on HumanEval+ but slower and weaker as an agent (4/6). inkling is
 use it only for its long context.
 
 **PC: Ornith for speed, Qwen3.6 (Strata) for quality.** Qwen3.6 on Strata matches the Mac on HumanEval+ (91.5 %) and had the best Aider rate,
-but it is 6× slower than the Mac (700 s per OpenCode task, 7.6 s TTFT) and 1 in 5 Aider replies was malformed. Ornith is fastest to answer
+but it is 6× slower than the Mac (700 s per OpenCode task, 7.6 s TTFT) and 1 of its 5 Aider exercises had a malformed reply. Ornith is fastest to answer
 (0.5 s TTFT, 2,200 tok/s prefill) but weaker (77 % HumanEval+, OpenCode 3/6) and draws ~118 W on the GPU, so it has the worst energy per solved task.
 Keep Ornith for OpenCode subagents (short, supervised steps); for unattended whole tasks the Mac's qwen36 beats every PC setup.
 **SERA-8B: drop it**: 80 % HumanEval+, 0/6 OpenCode, slowest generation (19 tok/s).
 
-Tool calls: one invalid call each for qwen36 and qwen4 (a missing argument; arguments that weren't JSON) out of hundreds; none on the PC.
+Tool calls: one invalid call each for qwen36 (of 69; a missing argument) and qwen4 (of 84; arguments that weren't JSON); none on the PC.
 Unintended changes: one real case, qwen36 deleting `@Disabled` markers in a Java test file during OpenCode.
 
 Caveats:
@@ -76,6 +86,7 @@ bin/bench.py      runs the suites for one setup (EvalPlus, OpenCode, Aider) and 
 bin/proxy.py      measuring proxy in front of the model server: TTFT, tokens, speeds, tool calls, invalid tool calls
 bin/monitor.py    power and memory sampler (Mac: ioreg + footprint; PC: nvidia-smi + PowerShell over ssh)
 bin/report.py     builds runs/REPORT.md and runs/report.json from the run folders
+bin/chart.py      draws docs/results-*.svg: python3 bin/chart.py runs/report.json docs
 bin/run-mac.sh    the overnight Mac run (uses an `llm switch|stop` helper to start models; replace with your own)
 bin/run-pc.sh     the overnight PC run; pcllama, pcstrata and winps start servers on Windows over ssh
 docker/Dockerfile sandbox image: Aider's benchmark image + EvalPlus + OpenCode 2.5.1
