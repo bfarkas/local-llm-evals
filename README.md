@@ -123,3 +123,9 @@ python3 bin/report.py
 Port 9101 is the `mac` machine, 9102 the `pc` one. Settings for the PC scripts come from the environment:
 `PC_HOST` (server address, default `gamingpc.local`), `PC_SSH` (`user@host` for ssh), `PC_KEY_FILE` (API key file).
 `monitor.py mac` reads the server's pid from `LLM_PID_FILE`.
+
+## License
+
+[MIT](LICENSE) for the scripts, charts and results. Third-party benchmark content in `data/` and `runs/` keeps its own
+license: the Polyglot exercises come from Exercism, the HumanEval+ prompts from
+[EvalPlus](https://github.com/evalplus/evalplus) and OpenAI's [HumanEval](https://github.com/openai/human-eval).
