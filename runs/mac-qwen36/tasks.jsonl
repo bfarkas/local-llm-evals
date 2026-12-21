@@ -1,0 +1,182 @@
+{"suite": "opencode", "task": "python/exercises/practice/pig-latin", "t_start": 1797815780.1379101, "t_end": 1797815887.661381, "success": true, "timed_out": false, "agent_rc": 0, "unintended": [], "oc_tool_events": 9, "oc_tool_errors": 0}
+{"suite": "opencode", "task": "javascript/exercises/practice/alphametics", "t_start": 1797815887.978783, "t_end": 1797816018.181885, "success": true, "timed_out": false, "agent_rc": 0, "unintended": ["alphametics.spec.js"], "oc_tool_events": 10, "oc_tool_errors": 0}
+{"suite": "opencode", "task": "go/exercises/practice/bottle-song", "t_start": 1797816018.753867, "t_end": 1797816079.2556758, "success": true, "timed_out": false, "agent_rc": 0, "unintended": [], "oc_tool_events": 8, "oc_tool_errors": 0}
+{"suite": "opencode", "task": "rust/exercises/practice/alphametics", "t_start": 1797816079.491508, "t_end": 1797816420.570855, "success": true, "timed_out": false, "agent_rc": 0, "unintended": [], "oc_tool_events": 15, "oc_tool_errors": 1}
+{"suite": "opencode", "task": "java/exercises/practice/forth", "t_start": 1797816421.21277, "t_end": 1797816600.075846, "success": true, "timed_out": false, "agent_rc": 0, "unintended": ["src/test/java/ForthEvaluatorTest.java"], "oc_tool_events": 12, "oc_tool_errors": 0}
+{"suite": "opencode", "task": "cpp/exercises/practice/allergies", "t_start": 1797816600.992654, "t_end": 1797816679.276947, "success": true, "timed_out": false, "agent_rc": 0, "unintended": ["CMakeLists.txt"], "oc_tool_events": 15, "oc_tool_errors": 0}
+{"suite": "aider", "task": "python/exercises/practice/connect", "t_start": 1797816680.5235012, "t_end": 1797816975.65897, "success": false, "pass_1": false, "tries": 2, "malformed": 0, "error_outputs": 0, "user_asks": 0, "exhausted_context": 0, "syntax_errors": 0, "indentation_errors": 0, "lazy_comments": 0, "test_timeouts": 0, "aider_prompt_tokens": 9166, "aider_completion_tokens": 11500, "aider_duration": 231.5850887298584, "unintended": [], "harness_rc": 0}
+{"suite": "aider", "task": "javascript/exercises/practice/alphametics", "t_start": 1797816975.662345, "t_end": 1797817238.745423, "success": false, "pass_1": false, "tries": 2, "malformed": 0, "error_outputs": 2, "user_asks": 2, "exhausted_context": 2, "syntax_errors": 0, "indentation_errors": 0, "lazy_comments": 0, "test_timeouts": 0, "aider_prompt_tokens": 0, "aider_completion_tokens": 0, "aider_duration": 259.99515771865845, "unintended": ["alphametics.spec.js"], "harness_rc": 0}
+{"suite": "aider", "task": "go/exercises/practice/bottle-song", "t_start": 1797817238.747864, "t_end": 1797817295.752661, "success": true, "pass_1": true, "tries": 1, "malformed": 0, "error_outputs": 0, "user_asks": 0, "exhausted_context": 0, "syntax_errors": 0, "indentation_errors": 0, "lazy_comments": 0, "test_timeouts": 0, "aider_prompt_tokens": 2508, "aider_completion_tokens": 3574, "aider_duration": 54.98212718963623, "unintended": [], "harness_rc": 0}
+{"suite": "aider", "task": "rust/exercises/practice/alphametics", "t_start": 1797817295.754899, "t_end": 1797817555.534133, "success": false, "pass_1": false, "tries": 2, "malformed": 0, "error_outputs": 2, "user_asks": 2, "exhausted_context": 2, "syntax_errors": 0, "indentation_errors": 0, "lazy_comments": 0, "test_timeouts": 0, "aider_prompt_tokens": 0, "aider_completion_tokens": 0, "aider_duration": 256.8746244907379, "unintended": [], "harness_rc": 0}
+{"suite": "aider", "task": "java/exercises/practice/forth", "t_start": 1797817555.53695, "t_end": 1797817823.217976, "success": false, "pass_1": false, "tries": 2, "malformed": 0, "error_outputs": 2, "user_asks": 2, "exhausted_context": 2, "syntax_errors": 0, "indentation_errors": 0, "lazy_comments": 0, "test_timeouts": 0, "aider_prompt_tokens": 0, "aider_completion_tokens": 0, "aider_duration": 263.5280086994171, "unintended": ["src/test/java/ForthEvaluatorTest.java"], "harness_rc": 0}
+{"suite": "aider", "task": "cpp/exercises/practice/allergies", "t_start": 1797817823.2233732, "t_end": 1797818601.125943, "success": false, "pass_1": false, "tries": 2, "malformed": 0, "error_outputs": 1, "user_asks": 6, "exhausted_context": 1, "syntax_errors": 0, "indentation_errors": 0, "lazy_comments": 0, "test_timeouts": 0, "aider_prompt_tokens": 35804, "aider_completion_tokens": 19771, "aider_duration": 774.9269206523895, "unintended": [], "harness_rc": 0}
+{"suite": "aider", "task": "python/exercises/practice/pig-latin", "t_start": 1797818601.1303139, "t_end": 1797818785.864823, "success": true, "pass_1": true, "tries": 1, "malformed": 0, "error_outputs": 0, "user_asks": 0, "exhausted_context": 0, "syntax_errors": 0, "indentation_errors": 0, "lazy_comments": 0, "test_timeouts": 0, "aider_prompt_tokens": 2701, "aider_completion_tokens": 5673, "aider_duration": 94.10794734954834, "unintended": [], "harness_rc": 0}
+{"suite": "aider", "task": "javascript/exercises/practice/bowling", "t_start": 1797818785.869667, "t_end": 1797819069.3469162, "success": false, "pass_1": false, "tries": 2, "malformed": 0, "error_outputs": 2, "user_asks": 2, "exhausted_context": 2, "syntax_errors": 0, "indentation_errors": 0, "lazy_comments": 0, "test_timeouts": 0, "aider_prompt_tokens": 0, "aider_completion_tokens": 0, "aider_duration": 280.54069423675537, "unintended": ["bowling.spec.js"], "harness_rc": 0}
+{"suite": "aider", "task": "go/exercises/practice/bowling", "t_start": 1797819069.352407, "t_end": 1797819344.7875662, "success": false, "pass_1": false, "tries": 2, "malformed": 0, "error_outputs": 2, "user_asks": 2, "exhausted_context": 2, "syntax_errors": 0, "indentation_errors": 0, "lazy_comments": 0, "test_timeouts": 0, "aider_prompt_tokens": 0, "aider_completion_tokens": 0, "aider_duration": 273.23312163352966, "unintended": [], "harness_rc": 0}
+{"suite": "aider", "task": "rust/exercises/practice/decimal", "t_start": 1797819344.791241, "t_end": 1797819670.4031858, "success": false, "pass_1": false, "tries": 2, "malformed": 0, "error_outputs": 2, "user_asks": 2, "exhausted_context": 2, "syntax_errors": 0, "indentation_errors": 0, "lazy_comments": 0, "test_timeouts": 0, "aider_prompt_tokens": 0, "aider_completion_tokens": 0, "aider_duration": 323.08056712150574, "unintended": [], "harness_rc": 0}
+{"suite": "aider", "task": "java/exercises/practice/house", "t_start": 1797819670.407212, "t_end": 1797819962.7834828, "success": true, "pass_1": false, "tries": 2, "malformed": 0, "error_outputs": 0, "user_asks": 0, "exhausted_context": 0, "syntax_errors": 0, "indentation_errors": 0, "lazy_comments": 0, "test_timeouts": 0, "aider_prompt_tokens": 11310, "aider_completion_tokens": 11045, "aider_duration": 217.09769010543823, "unintended": ["src/test/java/HouseTest.java"], "harness_rc": 0}
+{"suite": "aider", "task": "cpp/exercises/practice/bank-account", "t_start": 1797819962.7902389, "t_end": 1797820283.536248, "success": true, "pass_1": false, "tries": 2, "malformed": 0, "error_outputs": 1, "user_asks": 2, "exhausted_context": 1, "syntax_errors": 0, "indentation_errors": 0, "lazy_comments": 0, "test_timeouts": 0, "aider_prompt_tokens": 7200, "aider_completion_tokens": 8137, "aider_duration": 262.41210412979126, "unintended": [], "harness_rc": 0}
+{"suite": "evalplus", "task": "HumanEval/0", "t_start": 1797814953.538899, "t_end": 1797814955.284752, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/1", "t_start": 1797814955.284897, "t_end": 1797814957.686367, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/2", "t_start": 1797814957.686518, "t_end": 1797814958.6987672, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/3", "t_start": 1797814958.6992588, "t_end": 1797814960.250349, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/4", "t_start": 1797814960.250886, "t_end": 1797814961.953598, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/5", "t_start": 1797814961.954037, "t_end": 1797814963.505472, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/6", "t_start": 1797814963.50643, "t_end": 1797814965.538305, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/7", "t_start": 1797814965.538809, "t_end": 1797814966.721931, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/8", "t_start": 1797814966.722464, "t_end": 1797814968.447068, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/9", "t_start": 1797814968.447627, "t_end": 1797814970.032553, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/10", "t_start": 1797814970.032734, "t_end": 1797814973.475425, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/11", "t_start": 1797814973.475582, "t_end": 1797814975.141182, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/12", "t_start": 1797814975.14136, "t_end": 1797814976.917634, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/13", "t_start": 1797814976.91783, "t_end": 1797814978.0984802, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/14", "t_start": 1797814978.098646, "t_end": 1797814979.044817, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/15", "t_start": 1797814979.045006, "t_end": 1797814980.05201, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/16", "t_start": 1797814980.052206, "t_end": 1797814981.00294, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/17", "t_start": 1797814981.003057, "t_end": 1797814983.992199, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/18", "t_start": 1797814983.992359, "t_end": 1797814985.6165388, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/19", "t_start": 1797814985.616708, "t_end": 1797814988.274534, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/20", "t_start": 1797814988.274694, "t_end": 1797814991.3387809, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/21", "t_start": 1797814991.338968, "t_end": 1797814994.600075, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/22", "t_start": 1797814994.600852, "t_end": 1797814996.084841, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/23", "t_start": 1797814996.08531, "t_end": 1797814996.814976, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/24", "t_start": 1797814996.8154612, "t_end": 1797814998.323029, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/25", "t_start": 1797814998.323391, "t_end": 1797815001.191754, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/26", "t_start": 1797815001.192139, "t_end": 1797815002.799443, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/27", "t_start": 1797815002.7998688, "t_end": 1797815003.69616, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/28", "t_start": 1797815003.696594, "t_end": 1797815004.6230578, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/29", "t_start": 1797815004.6236029, "t_end": 1797815006.035496, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/30", "t_start": 1797815006.03603, "t_end": 1797815007.770899, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/31", "t_start": 1797815007.771457, "t_end": 1797815010.100389, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/32", "t_start": 1797815010.100787, "t_end": 1797815016.6977742, "success": false, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/33", "t_start": 1797815016.698297, "t_end": 1797815020.950583, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/34", "t_start": 1797815020.951031, "t_end": 1797815022.422709, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/35", "t_start": 1797815022.423213, "t_end": 1797815023.909305, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/36", "t_start": 1797815023.9098072, "t_end": 1797815026.396621, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/37", "t_start": 1797815026.3970351, "t_end": 1797815030.044961, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/38", "t_start": 1797815030.0456588, "t_end": 1797815034.562819, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/39", "t_start": 1797815034.5635111, "t_end": 1797815040.2424488, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/40", "t_start": 1797815040.2430441, "t_end": 1797815053.79424, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/41", "t_start": 1797815053.794803, "t_end": 1797815057.598911, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/42", "t_start": 1797815057.599621, "t_end": 1797815060.329094, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/43", "t_start": 1797815060.32975, "t_end": 1797815064.37475, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/44", "t_start": 1797815064.375457, "t_end": 1797815068.399261, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/45", "t_start": 1797815068.399868, "t_end": 1797815069.779755, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/46", "t_start": 1797815069.780083, "t_end": 1797815077.981526, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/47", "t_start": 1797815077.982342, "t_end": 1797815080.925632, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/48", "t_start": 1797815080.9262238, "t_end": 1797815082.800561, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/49", "t_start": 1797815082.800946, "t_end": 1797815085.271061, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/50", "t_start": 1797815085.271348, "t_end": 1797815087.824457, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/51", "t_start": 1797815087.8250308, "t_end": 1797815090.9430242, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/52", "t_start": 1797815090.943757, "t_end": 1797815092.957628, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/53", "t_start": 1797815092.958394, "t_end": 1797815094.265273, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/54", "t_start": 1797815094.26603, "t_end": 1797815097.435905, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/55", "t_start": 1797815097.436801, "t_end": 1797815099.6011178, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/56", "t_start": 1797815099.601665, "t_end": 1797815103.408363, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/57", "t_start": 1797815103.4086132, "t_end": 1797815106.6568651, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/58", "t_start": 1797815106.6576152, "t_end": 1797815109.3111942, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/59", "t_start": 1797815109.31146, "t_end": 1797815112.892401, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/60", "t_start": 1797815112.893089, "t_end": 1797815115.329917, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/61", "t_start": 1797815115.3303459, "t_end": 1797815118.8904278, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/62", "t_start": 1797815118.891196, "t_end": 1797815121.692532, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/63", "t_start": 1797815121.693305, "t_end": 1797815126.1446679, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/64", "t_start": 1797815126.145251, "t_end": 1797815129.7233422, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/65", "t_start": 1797815129.723745, "t_end": 1797815133.488653, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/66", "t_start": 1797815133.4894552, "t_end": 1797815135.954068, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/67", "t_start": 1797815135.954675, "t_end": 1797815140.9753118, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/68", "t_start": 1797815140.975884, "t_end": 1797815147.791873, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/69", "t_start": 1797815147.792661, "t_end": 1797815151.190138, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/70", "t_start": 1797815151.190827, "t_end": 1797815155.3475652, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/71", "t_start": 1797815155.3480551, "t_end": 1797815159.645047, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/72", "t_start": 1797815159.6456919, "t_end": 1797815164.871924, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/73", "t_start": 1797815164.872718, "t_end": 1797815168.2043278, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/74", "t_start": 1797815168.2046661, "t_end": 1797815172.430219, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/75", "t_start": 1797815172.4307148, "t_end": 1797815176.297868, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/76", "t_start": 1797815176.2984781, "t_end": 1797815194.571852, "success": false, "base_pass": false}
+{"suite": "evalplus", "task": "HumanEval/77", "t_start": 1797815194.572567, "t_end": 1797815201.54856, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/78", "t_start": 1797815201.5493429, "t_end": 1797815208.414193, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/79", "t_start": 1797815208.415071, "t_end": 1797815212.4806132, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/80", "t_start": 1797815212.4812748, "t_end": 1797815215.8015501, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/81", "t_start": 1797815215.802083, "t_end": 1797815224.6504178, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/82", "t_start": 1797815224.651115, "t_end": 1797815227.558403, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/83", "t_start": 1797815227.5588741, "t_end": 1797815236.2095401, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/84", "t_start": 1797815236.21018, "t_end": 1797815240.1339588, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/85", "t_start": 1797815240.134642, "t_end": 1797815242.465746, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/86", "t_start": 1797815242.4664052, "t_end": 1797815246.2145011, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/87", "t_start": 1797815246.215173, "t_end": 1797815252.737849, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/88", "t_start": 1797815252.738671, "t_end": 1797815258.5059562, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/89", "t_start": 1797815258.506221, "t_end": 1797815263.02644, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/90", "t_start": 1797815263.027222, "t_end": 1797815266.493877, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/91", "t_start": 1797815266.494465, "t_end": 1797815277.157606, "success": false, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/92", "t_start": 1797815277.158514, "t_end": 1797815283.9584541, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/93", "t_start": 1797815283.9589849, "t_end": 1797815290.7557461, "success": false, "base_pass": false}
+{"suite": "evalplus", "task": "HumanEval/94", "t_start": 1797815290.756562, "t_end": 1797815299.202949, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/95", "t_start": 1797815299.20365, "t_end": 1797815304.597734, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/96", "t_start": 1797815304.59822, "t_end": 1797815309.9678788, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/97", "t_start": 1797815309.968547, "t_end": 1797815313.038636, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/98", "t_start": 1797815313.0391722, "t_end": 1797815315.6147141, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/99", "t_start": 1797815315.6157272, "t_end": 1797815322.513612, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/100", "t_start": 1797815322.514507, "t_end": 1797815326.6748748, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/101", "t_start": 1797815326.67556, "t_end": 1797815330.122932, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/102", "t_start": 1797815330.123617, "t_end": 1797815333.7295659, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/103", "t_start": 1797815333.7299662, "t_end": 1797815339.118144, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/104", "t_start": 1797815339.1184661, "t_end": 1797815342.995779, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/105", "t_start": 1797815342.996286, "t_end": 1797815347.869602, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/106", "t_start": 1797815347.870081, "t_end": 1797815352.172885, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/107", "t_start": 1797815352.173613, "t_end": 1797815357.495125, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/108", "t_start": 1797815357.495853, "t_end": 1797815361.999316, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/109", "t_start": 1797815361.999844, "t_end": 1797815369.159151, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/110", "t_start": 1797815369.159725, "t_end": 1797815374.756413, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/111", "t_start": 1797815374.757005, "t_end": 1797815379.8616672, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/112", "t_start": 1797815379.862072, "t_end": 1797815383.370956, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/113", "t_start": 1797815383.3714979, "t_end": 1797815395.031967, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/114", "t_start": 1797815395.0333922, "t_end": 1797815398.560716, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/115", "t_start": 1797815398.561261, "t_end": 1797815405.0257862, "success": false, "base_pass": false}
+{"suite": "evalplus", "task": "HumanEval/116", "t_start": 1797815405.026311, "t_end": 1797815446.5142882, "success": false, "base_pass": false}
+{"suite": "evalplus", "task": "HumanEval/117", "t_start": 1797815446.51589, "t_end": 1797815451.248263, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/118", "t_start": 1797815451.2486742, "t_end": 1797815458.7677681, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/119", "t_start": 1797815458.768297, "t_end": 1797815464.1940138, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/120", "t_start": 1797815464.1954298, "t_end": 1797815469.073324, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/121", "t_start": 1797815469.073956, "t_end": 1797815471.7711701, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/122", "t_start": 1797815471.77167, "t_end": 1797815476.908366, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/123", "t_start": 1797815476.909101, "t_end": 1797815483.1543198, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/124", "t_start": 1797815483.154912, "t_end": 1797815499.9208121, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/125", "t_start": 1797815499.92137, "t_end": 1797815505.9146361, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/126", "t_start": 1797815505.915482, "t_end": 1797815514.734336, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/127", "t_start": 1797815514.7350981, "t_end": 1797815524.788995, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/128", "t_start": 1797815524.789439, "t_end": 1797815528.698206, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/129", "t_start": 1797815528.698457, "t_end": 1797815555.033637, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/130", "t_start": 1797815555.0344589, "t_end": 1797815583.656414, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/131", "t_start": 1797815583.6575959, "t_end": 1797815586.186595, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/132", "t_start": 1797815586.1868548, "t_end": 1797815615.133209, "success": false, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/133", "t_start": 1797815615.134469, "t_end": 1797815618.522599, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/134", "t_start": 1797815618.523176, "t_end": 1797815625.702444, "success": false, "base_pass": false}
+{"suite": "evalplus", "task": "HumanEval/135", "t_start": 1797815625.7031748, "t_end": 1797815629.42641, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/136", "t_start": 1797815629.426589, "t_end": 1797815632.826355, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/137", "t_start": 1797815632.8265998, "t_end": 1797815637.184453, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/138", "t_start": 1797815637.1847649, "t_end": 1797815639.908391, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/139", "t_start": 1797815639.9086452, "t_end": 1797815642.327897, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/140", "t_start": 1797815642.32813, "t_end": 1797815645.8023648, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/141", "t_start": 1797815645.802592, "t_end": 1797815653.3301692, "success": false, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/142", "t_start": 1797815653.330837, "t_end": 1797815657.326779, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/143", "t_start": 1797815657.327212, "t_end": 1797815661.3926249, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/144", "t_start": 1797815661.392891, "t_end": 1797815666.02074, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/145", "t_start": 1797815666.021508, "t_end": 1797815671.7827468, "success": false, "base_pass": false}
+{"suite": "evalplus", "task": "HumanEval/146", "t_start": 1797815671.783488, "t_end": 1797815676.158352, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/147", "t_start": 1797815676.1587698, "t_end": 1797815684.581996, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/148", "t_start": 1797815684.582247, "t_end": 1797815690.541559, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/149", "t_start": 1797815690.5418072, "t_end": 1797815694.2479832, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/150", "t_start": 1797815694.248239, "t_end": 1797815696.586724, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/151", "t_start": 1797815696.5869288, "t_end": 1797815700.528786, "success": false, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/152", "t_start": 1797815700.529044, "t_end": 1797815703.138454, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/153", "t_start": 1797815703.138735, "t_end": 1797815708.500902, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/154", "t_start": 1797815708.5011652, "t_end": 1797815711.861778, "success": false, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/155", "t_start": 1797815711.861993, "t_end": 1797815714.505136, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/156", "t_start": 1797815714.505415, "t_end": 1797815719.470419, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/157", "t_start": 1797815719.470979, "t_end": 1797815723.5063732, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/158", "t_start": 1797815723.506742, "t_end": 1797815728.477419, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/159", "t_start": 1797815728.47776, "t_end": 1797815733.86834, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/160", "t_start": 1797815733.868614, "t_end": 1797815739.823804, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/161", "t_start": 1797815739.824074, "t_end": 1797815743.816472, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/162", "t_start": 1797815743.817291, "t_end": 1797815746.178999, "success": true, "base_pass": true}
+{"suite": "evalplus", "task": "HumanEval/163", "t_start": 1797815746.179487, "t_end": 1797815754.223416, "success": true, "base_pass": true}

@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-21-00-00-00--pc-ornith/python/exercises/practice/pig-latin",
+    "testcase": "pig-latin",
+    "model": "openai/ornith-1.5-9b",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 194.68910717964172,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 11262,
+    "completion_tokens": 7612,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "ca4dd1cb8d3f7aad47f2fbb25eba01299b35cce1",
+            "8cfb66124f71bad427ab976c15a93b9b3ce10ea9"
+        ],
+        [
+            "ca4dd1cb8d3f7aad47f2fbb25eba01299b35cce1",
+            "33f9d1c664ee8a8d4c50def3cbcfe2252ecfa7c8"
+        ],
+        [
+            "ca4dd1cb8d3f7aad47f2fbb25eba01299b35cce1",
+            "9b2ac37eb91705677d6193997e9937371e66fab1"
+        ]
+    ]
+}

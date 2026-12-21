@@ -1,0 +1,4 @@
+#!/bin/zsh
+# run a PowerShell script from stdin on gamingpc (UTF-16LE base64 avoids quoting problems)
+enc=$(iconv -f UTF-8 -t UTF-16LE | base64)
+ssh -o BatchMode=yes ${PC_SSH:-user@gamingpc.local} "powershell -NoProfile -NonInteractive -EncodedCommand $enc" 2>&1 | sed 's/_x000D__x000A_/\n/g; s/<[^>]*>/ /g' | tr -s ' ' | grep -v -E '^\s*$|CLIXML|Preparing modules|PSCustomObject'

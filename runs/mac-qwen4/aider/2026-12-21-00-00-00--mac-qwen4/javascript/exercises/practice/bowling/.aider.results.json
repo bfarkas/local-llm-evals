@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-21-00-00-00--mac-qwen4/javascript/exercises/practice/bowling",
+    "testcase": "bowling",
+    "model": "openai/qwen4-35b-a3b",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 338.1376266479492,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 1,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 2745,
+    "completion_tokens": 3383,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "b198a87487428db132a7e6375ae1f4d0701dc3b3",
+            "5ae0500764934dd2ba9c7481d977fcda128aac2a"
+        ],
+        [
+            "b198a87487428db132a7e6375ae1f4d0701dc3b3",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ]
+    ]
+}

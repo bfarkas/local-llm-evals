@@ -1,0 +1,12 @@
+#!/bin/zsh
+# pcstrata: stop llama.cpp on gamingpc and start the Strata task (preset "Qwen36 32K"); waits until it serves.
+W=$HOME/models/evals/bin/winps
+$W <<'PS' | tail -1
+Stop-ScheduledTask -TaskName 'llama.cpp LAN' -ErrorAction SilentlyContinue
+Get-Process | Where-Object { $_.Path -like 'C:\llama.cpp\*' } | Stop-Process -Force
+Start-Sleep 3
+Start-ScheduledTask -TaskName 'Strata Qwen4 LAN'; 'started strata'
+PS
+K=$(<${PC_KEY_FILE:-$HOME/.config/llm-evals/pc.key})
+for i in {1..100}; do curl -sf -m 3 -H "Authorization: Bearer $K" http://${PC_HOST:-gamingpc.local}:8081/v1/models | grep -q qwen3.6 && { echo "serving strata qwen3.6"; exit 0 }; sleep 6; done
+echo "strata not ready"; exit 1

@@ -1,0 +1,426 @@
+> Task :compileJava UP-TO-DATE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test FAILED
+
+ForthEvaluatorTest > testErrorIfSwappingAttemptedWithOneNumberOnTheStack() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testErrorIfSwappingAttemptedWithOneNumberOnTheStack$12(ForthEvaluatorTest.java:217)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testErrorIfSwappingAttemptedWithOneNumberOnTheStack(ForthEvaluatorTest.java:217)
+
+ForthEvaluatorTest > testCombinedAdditionAndMultiplication() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testCombinedAdditionAndMultiplication(ForthEvaluatorTest.java:159)
+
+ForthEvaluatorTest > testUserDefinedWordsAreCaseInsensitive() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testUserDefinedWordsAreCaseInsensitive(ForthEvaluatorTest.java:336)
+
+ForthEvaluatorTest > testOverCopiesTheSecondElementIfThereAreMoreThanTwo() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testOverCopiesTheSecondElementIfThereAreMoreThanTwo(ForthEvaluatorTest.java:229)
+
+ForthEvaluatorTest > testOverCopiesTheSecondElementIfThereAreOnlyTwo() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testOverCopiesTheSecondElementIfThereAreOnlyTwo(ForthEvaluatorTest.java:223)
+
+ForthEvaluatorTest > testErrorIfOveringAttemptedWithNothingOnTheStack() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testErrorIfOveringAttemptedWithNothingOnTheStack$13(ForthEvaluatorTest.java:236)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testErrorIfOveringAttemptedWithNothingOnTheStack(ForthEvaluatorTest.java:236)
+
+ForthEvaluatorTest > testErrorIfAdditionAttemptedWithOneNumberOnTheStack() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testErrorIfAdditionAttemptedWithOneNumberOnTheStack$1(ForthEvaluatorTest.java:43)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testErrorIfAdditionAttemptedWithOneNumberOnTheStack(ForthEvaluatorTest.java:43)
+
+ForthEvaluatorTest > testAdditionForMoreThanTwoValuesOnTheStack() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testAdditionForMoreThanTwoValuesOnTheStack(ForthEvaluatorTest.java:49)
+
+ForthEvaluatorTest > testUserDefinedOperatorsCanConsistOfBuiltInOperators() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testUserDefinedOperatorsCanConsistOfBuiltInOperators(ForthEvaluatorTest.java:249)
+
+ForthEvaluatorTest > testErrorIfSwappingAttemptedWithNothingOnTheStack() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testErrorIfSwappingAttemptedWithNothingOnTheStack$11(ForthEvaluatorTest.java:210)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testErrorIfSwappingAttemptedWithNothingOnTheStack(ForthEvaluatorTest.java:210)
+
+ForthEvaluatorTest > testErrorIfSubtractionAttemptedWithNothingOnTheStack() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testErrorIfSubtractionAttemptedWithNothingOnTheStack$2(ForthEvaluatorTest.java:62)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testErrorIfSubtractionAttemptedWithNothingOnTheStack(ForthEvaluatorTest.java:62)
+
+ForthEvaluatorTest > testDropRemovesTheTopValueOnTheStackIfItIsTheOnlyOne() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testDropRemovesTheTopValueOnTheStackIfItIsTheOnlyOne(ForthEvaluatorTest.java:181)
+
+ForthEvaluatorTest > testErrorIfDuplicatingAttemptedWithNothingOnTheStack() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testErrorIfDuplicatingAttemptedWithNothingOnTheStack$9(ForthEvaluatorTest.java:175)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testErrorIfDuplicatingAttemptedWithNothingOnTheStack(ForthEvaluatorTest.java:175)
+
+ForthEvaluatorTest > testCannotRedefineNonNegativeNumbers() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testCannotRedefineNonNegativeNumbers$15(ForthEvaluatorTest.java:292)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testCannotRedefineNonNegativeNumbers(ForthEvaluatorTest.java:292)
+
+ForthEvaluatorTest > testCanRedefineAUserDefinedOperator() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testCanRedefineAUserDefinedOperator(ForthEvaluatorTest.java:261)
+
+ForthEvaluatorTest > testTwoNumbersCanBeSubtracted() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testTwoNumbersCanBeSubtracted(ForthEvaluatorTest.java:55)
+
+ForthEvaluatorTest > testThatIntegerDivisionIsUsed() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testThatIntegerDivisionIsUsed(ForthEvaluatorTest.java:112)
+
+ForthEvaluatorTest > testSwapSwapsTheTopTwosValueOnTheStackIfTheyAreTheOnlyOnes() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testSwapSwapsTheTopTwosValueOnTheStackIfTheyAreTheOnlyOnes(ForthEvaluatorTest.java:198)
+
+ForthEvaluatorTest > testErrorIfSubtractionAttemptedWithOneNumberOnTheStack() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testErrorIfSubtractionAttemptedWithOneNumberOnTheStack$3(ForthEvaluatorTest.java:70)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testErrorIfSubtractionAttemptedWithOneNumberOnTheStack(ForthEvaluatorTest.java:70)
+
+ForthEvaluatorTest > testErrorIfOveringAttemptedWithOneNumberOnTheStack() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testErrorIfOveringAttemptedWithOneNumberOnTheStack$14(ForthEvaluatorTest.java:243)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testErrorIfOveringAttemptedWithOneNumberOnTheStack(ForthEvaluatorTest.java:243)
+
+ForthEvaluatorTest > testErrorIfMultiplicationAttemptedWithOneNumberOnTheStack() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testErrorIfMultiplicationAttemptedWithOneNumberOnTheStack$5(ForthEvaluatorTest.java:95)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testErrorIfMultiplicationAttemptedWithOneNumberOnTheStack(ForthEvaluatorTest.java:95)
+
+ForthEvaluatorTest > testCombinedMultiplicationAndAddition() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testCombinedMultiplicationAndAddition(ForthEvaluatorTest.java:154)
+
+ForthEvaluatorTest > testCombinedAdditionAndSubtraction() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testCombinedAdditionAndSubtraction(ForthEvaluatorTest.java:144)
+
+ForthEvaluatorTest > testErrorIfDroppingAttemptedWithNothingOnTheStack() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testErrorIfDroppingAttemptedWithNothingOnTheStack$10(ForthEvaluatorTest.java:192)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testErrorIfDroppingAttemptedWithNothingOnTheStack(ForthEvaluatorTest.java:192)
+
+ForthEvaluatorTest > testSubtractionForMoreThanTwoValuesOnTheStack() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testSubtractionForMoreThanTwoValuesOnTheStack(ForthEvaluatorTest.java:76)
+
+ForthEvaluatorTest > testErrorIfMultiplicationAttemptedWithNothingOnTheStack() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testErrorIfMultiplicationAttemptedWithNothingOnTheStack$4(ForthEvaluatorTest.java:88)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testErrorIfMultiplicationAttemptedWithNothingOnTheStack(ForthEvaluatorTest.java:88)
+
+ForthEvaluatorTest > testErrorIfDivisionAttemptedWithOneNumberOnTheStack() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testErrorIfDivisionAttemptedWithOneNumberOnTheStack$8(ForthEvaluatorTest.java:132)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testErrorIfDivisionAttemptedWithOneNumberOnTheStack(ForthEvaluatorTest.java:132)
+
+ForthEvaluatorTest > testDropRemovesTheTopValueOnTheStackIfItIsNotTheOnlyOne() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testDropRemovesTheTopValueOnTheStackIfItIsNotTheOnlyOne(ForthEvaluatorTest.java:186)
+
+ForthEvaluatorTest > testErrorIfAdditionAttemptedWithNothingOnTheStack() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testErrorIfAdditionAttemptedWithNothingOnTheStack$0(ForthEvaluatorTest.java:36)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testErrorIfAdditionAttemptedWithNothingOnTheStack(ForthEvaluatorTest.java:36)
+
+ForthEvaluatorTest > testNegativeNumbersArePushedOntoTheStack() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testNegativeNumbersArePushedOntoTheStack(ForthEvaluatorTest.java:23)
+
+ForthEvaluatorTest > testCanDefineWordThatUsesWordWithTheSameName() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testCanDefineWordThatUsesWordWithTheSameName(ForthEvaluatorTest.java:285)
+
+ForthEvaluatorTest > testTwoNumbersCanBeMultiplied() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testTwoNumbersCanBeMultiplied(ForthEvaluatorTest.java:82)
+
+ForthEvaluatorTest > testDefinitionsAreCaseInsensitive() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testDefinitionsAreCaseInsensitive(ForthEvaluatorTest.java:342)
+
+ForthEvaluatorTest > testTwoNumbersCanBeDivided() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testTwoNumbersCanBeDivided(ForthEvaluatorTest.java:107)
+
+ForthEvaluatorTest > testDivisionForMoreThanTwoValuesOnTheStack() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testDivisionForMoreThanTwoValuesOnTheStack(ForthEvaluatorTest.java:138)
+
+ForthEvaluatorTest > testCanOverrideBuiltInArithmeticOperators() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testCanOverrideBuiltInArithmeticOperators(ForthEvaluatorTest.java:273)
+
+ForthEvaluatorTest > testUserDefinedOperatorsAreEvaluatedInTheCorrectOrder() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testUserDefinedOperatorsAreEvaluatedInTheCorrectOrder(ForthEvaluatorTest.java:255)
+
+ForthEvaluatorTest > testErrorIfDividingByZero() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testErrorIfDividingByZero$6(ForthEvaluatorTest.java:118)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testErrorIfDividingByZero(ForthEvaluatorTest.java:118)
+
+ForthEvaluatorTest > testOverIsCaseInsensitive() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testOverIsCaseInsensitive(ForthEvaluatorTest.java:330)
+
+ForthEvaluatorTest > testCannotRedefineNegativeNumbers() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testCannotRedefineNegativeNumbers$16(ForthEvaluatorTest.java:299)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testCannotRedefineNegativeNumbers(ForthEvaluatorTest.java:299)
+
+ForthEvaluatorTest > testErrorIfEvaluatingAnUndefinedOperator() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testErrorIfEvaluatingAnUndefinedOperator$17(ForthEvaluatorTest.java:306)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testErrorIfEvaluatingAnUndefinedOperator(ForthEvaluatorTest.java:306)
+
+ForthEvaluatorTest > testSwapSwapsTheTopTwosValueOnTheStackIfTheyAreNotTheOnlyOnes() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testSwapSwapsTheTopTwosValueOnTheStackIfTheyAreNotTheOnlyOnes(ForthEvaluatorTest.java:203)
+
+ForthEvaluatorTest > testCanOverrideBuiltInWordOperators() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testCanOverrideBuiltInWordOperators(ForthEvaluatorTest.java:267)
+
+ForthEvaluatorTest > testDefinitionsAreOnlyDefinedLocally() SKIPPED
+
+ForthEvaluatorTest > testCombinedMultiplicationAndDivision() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testCombinedMultiplicationAndDivision(ForthEvaluatorTest.java:149)
+
+ForthEvaluatorTest > testCanUseDifferentWordsWithTheSameName() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testCanUseDifferentWordsWithTheSameName(ForthEvaluatorTest.java:279)
+
+ForthEvaluatorTest > testNumbersAreJustPushedOntoTheStack() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testNumbersAreJustPushedOntoTheStack(ForthEvaluatorTest.java:17)
+
+ForthEvaluatorTest > testDupIsCaseInsensitive() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testDupIsCaseInsensitive(ForthEvaluatorTest.java:312)
+
+ForthEvaluatorTest > testTwoNumbersCanBeAdded() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testTwoNumbersCanBeAdded(ForthEvaluatorTest.java:29)
+
+ForthEvaluatorTest > testErrorIfDivisionAttemptedWithNothingOnTheStack() FAILED
+    java.lang.AssertionError: 
+    Expecting actual throwable to be an instance of:
+      java.lang.IllegalArgumentException
+    but was:
+      java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+    	at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+    	at ForthEvaluatorTest.lambda$testErrorIfDivisionAttemptedWithNothingOnTheStack$7(ForthEvaluatorTest.java:125)
+    	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63)
+    	...(82 remaining lines not displayed - this can be changed with Assertions.setMaxStackTraceElementsDisplayed)
+        at ForthEvaluatorTest.testErrorIfDivisionAttemptedWithNothingOnTheStack(ForthEvaluatorTest.java:125)
+
+ForthEvaluatorTest > testDupCopiesTopValueOnTheStack() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testDupCopiesTopValueOnTheStack(ForthEvaluatorTest.java:169)
+
+ForthEvaluatorTest > testDropIsCaseInsensitive() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testDropIsCaseInsensitive(ForthEvaluatorTest.java:318)
+
+ForthEvaluatorTest > testMultiplicationForMoreThanTwoValuesOnTheStack() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testMultiplicationForMoreThanTwoValuesOnTheStack(ForthEvaluatorTest.java:101)
+
+ForthEvaluatorTest > testSwapIsCaseInsensitive() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testSwapIsCaseInsensitive(ForthEvaluatorTest.java:324)
+
+ForthEvaluatorTest > testDupCopiesAValueOnTheStack() FAILED
+    java.lang.UnsupportedOperationException: Please implement the evaluateProgram method
+        at ForthEvaluator.evaluateProgram(ForthEvaluator.java:5)
+        at ForthEvaluatorTest.testDupCopiesAValueOnTheStack(ForthEvaluatorTest.java:164)
+
+55 tests completed, 54 failed, 1 skipped
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':test'.
+> There were failing tests. See the report at: file:///work/opencode/java_exercises_practice_forth/build/reports/tests/test/index.html
+
+* Try:
+> Run with --scan to get full insights.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.7/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 2s
+3 actionable tasks: 2 executed, 1 up-to-date

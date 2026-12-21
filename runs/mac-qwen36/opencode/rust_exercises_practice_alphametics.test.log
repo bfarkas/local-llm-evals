@@ -1,0 +1,30 @@
+   Compiling alphametics v1.3.0 (/work/opencode/rust_exercises_practice_alphametics)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.45s
+     Running unittests src/lib.rs (target/debug/build/alphametics/38c0964003cfb808/out/alphametics-38c0964003cfb808)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/alphametics.rs (target/debug/build/alphametics/6592baf1a2425872/out/alphametics-6592baf1a2425872)
+
+running 10 tests
+test leading_zero_solution_is_invalid ... ok
+test puzzle_with_four_letters ... ok
+test puzzle_with_seven_letters ... ok
+test puzzle_with_six_letters ... ok
+test puzzle_with_eight_letters ... ok
+test puzzle_with_ten_letters_and_199_addends ... ok
+test puzzle_with_three_letters ... ok
+test puzzle_with_two_digits_final_carry ... ok
+test solution_must_have_unique_value_for_each_letter ... ok
+test puzzle_with_ten_letters ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+   Doc-tests alphametics
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,21 @@
+
+> test
+> jest ./*
+
+PASS ./alphametics.spec.js
+  Solve the alphametics puzzle
+    ✓ puzzle with three letters (2 ms)
+    ✓ solution must have unique value for each letter (2 ms)
+    ✓ leading zero solution is invalid
+    ✓ puzzle with four letters
+    ✓ puzzle with six letters (1 ms)
+    ✓ puzzle with seven letters (1 ms)
+    ✓ puzzle with eight letters (1 ms)
+    ✓ puzzle with ten letters (26 ms)
+    ✓ puzzle with ten letters and 199 addends (23 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       9 passed, 9 total
+Snapshots:   0 total
+Time:        0.231 s, estimated 1 s
+Ran all test suites matching ./LICENSE|./alphametics.js|./alphametics.spec.js|./babel.config.js|./node_modules|./package-lock.json|./package.json.

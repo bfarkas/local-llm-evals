@@ -1,0 +1,115 @@
+stopped qwen36
+starting qwen36 (splash).... ready on http://127.0.0.1:8081
+02:02:33 mac-qwen36 suite evalplus
+02:15:54 mac-qwen36 evalplus: sanitize + evaluate
+02:16:20 mac-qwen36 Load from ground-truth from /root/.cache/evalplus/fe585eb4df8c88d844eeb463ea4d0302.pkl | Reading samples... |  | 0it [00:00, ?it/s] | 164it [00:00, 3179.52it/s] |  |   0%|          | 0/164 [00:00<?, ?it/s] |   2%|▏         | 4/164 [00:00<00:04, 39.82it/s] |   7%|▋         | 12/164 [00:00<00:02, 57.09it/s] |  11%|█         | 18/164 [00:00<00:05, 28.27it/s] |  13%|█▎        | 22/164 [00:00<00:05, 25.07it/s] |  16%|█▌        | 26/164 [00:01<00:07, 17.76it/s] |  18%|█▊        | 30/164 [00:01<00:06, 20.75it/s] |  21%|██        | 34/164 [00:01<00:05, 23.42it/s] |  23%|██▎       | 37/164 [00:01<00:09, 13.19it/s] |  24%|██▍       | 40/164 [00:02<00:08, 15.35it/s] |  27%|██▋       | 44/164 [00:02<00:06, 18.44it/s] |  29%|██▉       | 48/164 [00:02<00:05, 21.54it/s] |  31%|███       | 51/164 [00:02<00:04, 23.19it/s] |  34%|███▎      | 55/164 [00:02<00:04, 26.60it/s] |  36%|███▌      | 59/164 [00:02<00:03, 28.31it/s] |  38%|███▊      | 63/164 [00:02<00:03, 30.36it/s] |  41%|████      | 67/164 [00:02<00:03, 30.92it/s] |  43%|████▎     | 71/164 [00:02<00:02, 31.23it/s] |  46%|████▌     | 75/164 [00:03<00:02, 31.83it/s] |  48%|████▊     | 79/164 [00:03<00:02, 33.70it/s] |  51%|█████     | 83/164 [00:05<00:15,  5.08it/s] |  53%|█████▎    | 87/164 [00:05<00:11,  6.87it/s] |  55%|█████▍    | 90/164 [00:05<00:08,  8.45it/s] |  58%|█████▊    | 95/164 [00:05<00:05, 11.86it/s] |  60%|██████    | 99/164 [00:06<00:04, 14.15it/s] |  63%|██████▎   | 103/164 [00:06<00:04, 15.12it/s] |  65%|██████▌   | 107/164 [00:06<00:03, 17.97it/s] |  68%|██████▊   | 111/164 [00:06<00:02, 21.07it/s] |  72%|███████▏  | 118/164 [00:06<00:01, 29.89it/s] |  77%|███████▋  | 126/164 [00:06<00:00, 39.10it/s] |  80%|████████  | 132/164 [00:07<00:01, 23.98it/s] |  83%|████████▎ | 136/164 [00:07<00:01, 24.85it/s] |  85%|████████▌ | 140/164 [00:08<00:02,  8.31it/s] |  87%|████████▋ | 143/164 [00:08<00:02,  9.49it/s] |  89%|████████▉ | 146/164 [00:09<00:01, 10.11it/s] |  91%|█████████▏| 150/164 [00:09<00:01, 12.94it/s] |  95%|█████████▍| 155/164 [00:09<00:00, 17.06it/s] |  97%|█████████▋| 159/164 [00:09<00:00, 20.17it/s] |  99%|█████████▉| 163/164 [00:09<00:00, 23.31it/s] | 100%|██████████| 164/164 [00:09<00:00, 16.54it/s] | humaneval (base tests) | pass@1:	0.963 | humaneval+ (base + extra tests) | pass@1:	0.927
+02:16:20 mac-qwen36 evalplus: no results file 
+02:16:20 mac-qwen36 suite opencode
+02:18:07 mac-qwen36 opencode python/exercises/practice/pig-latin pass rc=0
+02:20:18 mac-qwen36 opencode javascript/exercises/practice/alphametics pass rc=0
+02:21:19 mac-qwen36 opencode go/exercises/practice/bottle-song pass rc=0
+02:27:01 mac-qwen36 opencode rust/exercises/practice/alphametics pass rc=0
+02:30:00 mac-qwen36 opencode java/exercises/practice/forth pass rc=0
+02:31:20 mac-qwen36 opencode cpp/exercises/practice/allergies pass rc=0
+02:31:20 mac-qwen36 suite aider
+02:36:15 mac-qwen36 aider python/exercises/practice/connect fail
+02:40:38 mac-qwen36 aider javascript/exercises/practice/alphametics fail
+02:41:35 mac-qwen36 aider go/exercises/practice/bottle-song pass
+02:45:55 mac-qwen36 aider rust/exercises/practice/alphametics fail
+02:50:23 mac-qwen36 aider java/exercises/practice/forth fail
+03:03:21 mac-qwen36 aider cpp/exercises/practice/allergies fail
+03:06:25 mac-qwen36 aider python/exercises/practice/pig-latin pass
+03:11:09 mac-qwen36 aider javascript/exercises/practice/bowling fail
+03:15:44 mac-qwen36 aider go/exercises/practice/bowling fail
+03:21:10 mac-qwen36 aider rust/exercises/practice/decimal fail
+03:26:02 mac-qwen36 aider java/exercises/practice/house pass
+03:31:23 mac-qwen36 aider cpp/exercises/practice/bank-account pass
+03:31:23 mac-qwen36 done
+stopped qwen36
+starting qwen4 (splash)................ ready on http://127.0.0.1:8081
+03:32:28 mac-qwen4 suite evalplus
+03:54:22 mac-qwen4 evalplus: sanitize + evaluate
+03:54:48 mac-qwen4 Load from ground-truth from /root/.cache/evalplus/fe585eb4df8c88d844eeb463ea4d0302.pkl | Reading samples... |  | 0it [00:00, ?it/s] | 164it [00:00, 3962.06it/s] |  |   0%|          | 0/164 [00:00<?, ?it/s] |   3%|▎         | 5/164 [00:00<00:03, 44.75it/s] |   9%|▊         | 14/164 [00:00<00:03, 48.50it/s] |  12%|█▏        | 19/164 [00:00<00:05, 26.46it/s] |  15%|█▍        | 24/164 [00:01<00:07, 19.91it/s] |  16%|█▋        | 27/164 [00:01<00:06, 21.17it/s] |  20%|█▉        | 32/164 [00:01<00:06, 21.45it/s] |  22%|██▏       | 36/164 [00:01<00:06, 18.49it/s] |  24%|██▍       | 39/164 [00:01<00:06, 19.04it/s] |  28%|██▊       | 46/164 [00:01<00:04, 27.40it/s] |  32%|███▏      | 52/164 [00:01<00:03, 33.52it/s] |  35%|███▌      | 58/164 [00:02<00:02, 39.15it/s] |  40%|███▉      | 65/164 [00:02<00:02, 45.74it/s] |  43%|████▎     | 71/164 [00:02<00:01, 48.52it/s] |  48%|████▊     | 78/164 [00:02<00:01, 52.25it/s] |  51%|█████     | 84/164 [00:04<00:08,  9.56it/s] |  54%|█████▍    | 89/164 [00:04<00:06, 11.54it/s] |  57%|█████▋    | 94/164 [00:04<00:05, 12.02it/s] |  61%|██████    | 100/164 [00:04<00:04, 15.69it/s] |  65%|██████▍   | 106/164 [00:05<00:02, 20.08it/s] |  68%|██████▊   | 112/164 [00:05<00:02, 25.14it/s] |  72%|███████▏  | 118/164 [00:05<00:01, 29.87it/s] |  77%|███████▋  | 127/164 [00:05<00:00, 39.95it/s] |  81%|████████  | 133/164 [00:05<00:01, 27.24it/s] |  84%|████████▍ | 138/164 [00:05<00:00, 28.30it/s] |  87%|████████▋ | 143/164 [00:06<00:00, 27.27it/s] |  90%|█████████ | 148/164 [00:06<00:00, 30.33it/s] |  93%|█████████▎| 152/164 [00:06<00:00, 29.41it/s] |  97%|█████████▋| 159/164 [00:06<00:00, 36.57it/s] | 100%|██████████| 164/164 [00:10<00:00,  4.10it/s] | 100%|██████████| 164/164 [00:10<00:00, 15.44it/s] | humaneval (base tests) | pass@1:	0.939 | humaneval+ (base + extra tests) | pass@1:	0.909
+03:54:48 mac-qwen4 evalplus: no results file 
+03:54:48 mac-qwen4 suite opencode
+03:57:28 mac-qwen4 opencode python/exercises/practice/pig-latin pass rc=0
+04:09:29 mac-qwen4 opencode javascript/exercises/practice/alphametics fail rc=124
+04:11:21 mac-qwen4 opencode go/exercises/practice/bottle-song pass rc=0
+04:18:15 mac-qwen4 opencode rust/exercises/practice/alphametics pass rc=0
+04:24:53 mac-qwen4 opencode java/exercises/practice/forth pass rc=0
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 52780)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+04:35:03 mac-qwen4 opencode cpp/exercises/practice/allergies fail rc=0
+04:35:03 mac-qwen4 suite aider
+04:42:10 mac-qwen4 aider python/exercises/practice/connect fail
+04:48:54 mac-qwen4 aider javascript/exercises/practice/alphametics fail
+04:51:06 mac-qwen4 aider go/exercises/practice/bottle-song pass
+04:58:25 mac-qwen4 aider rust/exercises/practice/alphametics fail
+05:05:46 mac-qwen4 aider java/exercises/practice/forth fail
+05:12:22 mac-qwen4 aider cpp/exercises/practice/allergies pass
+05:14:30 mac-qwen4 aider python/exercises/practice/pig-latin pass
+05:20:12 mac-qwen4 aider javascript/exercises/practice/bowling fail
+05:26:42 mac-qwen4 aider go/exercises/practice/bowling fail
+05:34:23 mac-qwen4 aider rust/exercises/practice/decimal fail
+05:37:28 mac-qwen4 aider java/exercises/practice/house fail
+05:48:36 mac-qwen4 aider cpp/exercises/practice/bank-account fail
+05:48:37 mac-qwen4 done
+stopped qwen4
+starting inkling (splash).......... ready on http://127.0.0.1:8081
+05:50:03 mac-inkling suite evalplus
+07:01:19 mac-inkling evalplus: sanitize + evaluate
+07:01:43 mac-inkling Load from ground-truth from /root/.cache/evalplus/fe585eb4df8c88d844eeb463ea4d0302.pkl | Reading samples... |  | 0it [00:00, ?it/s] | 164it [00:00, 4497.44it/s] |  |   0%|          | 0/164 [00:00<?, ?it/s] |   2%|▏         | 3/164 [00:00<00:05, 28.83it/s] |   5%|▌         | 9/164 [00:00<00:03, 42.45it/s] |   9%|▊         | 14/164 [00:00<00:04, 37.44it/s] |  11%|█         | 18/164 [00:00<00:05, 25.41it/s] |  13%|█▎        | 22/164 [00:00<00:04, 28.64it/s] |  16%|█▌        | 26/164 [00:00<00:05, 26.94it/s] |  18%|█▊        | 30/164 [00:01<00:04, 29.49it/s] |  21%|██▏       | 35/164 [00:01<00:03, 33.35it/s] |  24%|██▍       | 39/164 [00:01<00:07, 17.26it/s] |  27%|██▋       | 44/164 [00:01<00:05, 22.00it/s] |  29%|██▉       | 48/164 [00:01<00:05, 22.63it/s] |  32%|███▏      | 53/164 [00:02<00:04, 27.11it/s] |  35%|███▌      | 58/164 [00:02<00:03, 31.57it/s] |  39%|███▉      | 64/164 [00:02<00:02, 37.32it/s] |  42%|████▏     | 69/164 [00:02<00:02, 40.13it/s] |  45%|████▌     | 74/164 [00:02<00:02, 42.45it/s] |  49%|████▉     | 80/164 [00:02<00:01, 46.51it/s] |  52%|█████▏    | 85/164 [00:04<00:09,  8.48it/s] |  55%|█████▍    | 90/164 [00:04<00:06, 11.08it/s] |  58%|█████▊    | 95/164 [00:04<00:04, 14.35it/s] |  61%|██████    | 100/164 [00:04<00:04, 15.42it/s] |  63%|██████▎   | 104/164 [00:04<00:03, 18.21it/s] |  66%|██████▋   | 109/164 [00:05<00:02, 22.28it/s] |  70%|███████   | 115/164 [00:05<00:01, 27.79it/s] |  76%|███████▌  | 125/164 [00:05<00:00, 40.47it/s] |  80%|███████▉  | 131/164 [00:05<00:01, 28.82it/s] |  83%|████████▎ | 136/164 [00:05<00:00, 28.67it/s] |  85%|████████▌ | 140/164 [00:06<00:02, 10.57it/s] |  89%|████████▉ | 146/164 [00:07<00:01, 14.16it/s] |  91%|█████████▏| 150/164 [00:07<00:00, 15.55it/s] |  95%|█████████▌| 156/164 [00:07<00:00, 20.36it/s] |  98%|█████████▊| 161/164 [00:07<00:00, 24.31it/s] | 100%|██████████| 164/164 [00:07<00:00, 20.69it/s] | humaneval (base tests) | pass@1:	0.951 | humaneval+ (base + extra tests) | pass@1:	0.921
+07:01:43 mac-inkling evalplus: no results file 
+07:01:43 mac-inkling suite opencode
+07:08:59 mac-inkling opencode python/exercises/practice/pig-latin pass rc=0
+07:17:05 mac-inkling opencode javascript/exercises/practice/alphametics pass rc=0
+07:18:46 mac-inkling opencode go/exercises/practice/bottle-song pass rc=0
+07:26:53 mac-inkling opencode rust/exercises/practice/alphametics pass rc=0
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54253)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+07:39:06 mac-inkling opencode java/exercises/practice/forth fail rc=124
+07:42:48 mac-inkling opencode cpp/exercises/practice/allergies pass rc=0
+07:42:48 mac-inkling suite aider
+07:52:42 mac-inkling aider python/exercises/practice/connect fail
+07:53:38 mac-inkling aider javascript/exercises/practice/alphametics fail
+08:02:01 mac-inkling aider go/exercises/practice/bottle-song fail
+08:02:01 mac-inkling aider: time budget used up
+08:02:02 mac-inkling done
+stopped inkling
+08:02:03 MAC DONE

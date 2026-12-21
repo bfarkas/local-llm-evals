@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-21-00-00-00--mac-inkling/javascript/exercises/practice/alphametics",
+    "testcase": "alphametics",
+    "model": "openai/inkling",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 53.055514335632324,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 6420,
+    "completion_tokens": 789,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "005e1ba403fc62477dbff70ff7b6bbc902bd89ae",
+            "44f501a250676c1432f5df98747db2005b4f951e"
+        ],
+        [
+            "005e1ba403fc62477dbff70ff7b6bbc902bd89ae",
+            "4a09deb3d7e09b126efe69c84e202d67cc1de995"
+        ]
+    ]
+}

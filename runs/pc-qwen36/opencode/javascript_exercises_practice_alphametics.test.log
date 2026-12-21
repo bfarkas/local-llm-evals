@@ -1,0 +1,72 @@
+
+> test
+> jest ./*
+
+FAIL ./alphametics.spec.js
+  Solve the alphametics puzzle
+    ✓ puzzle with three letters (6 ms)
+    ✓ solution must have unique value for each letter (1 ms)
+    ✓ leading zero solution is invalid (1 ms)
+    ✓ puzzle with four letters (1 ms)
+    ✕ puzzle with six letters (3 ms)
+    ✕ puzzle with seven letters (1 ms)
+    ✕ puzzle with eight letters (1 ms)
+    ✓ puzzle with ten letters (24 ms)
+    ✓ puzzle with ten letters and 199 addends (64 ms)
+
+  ● Solve the alphametics puzzle › puzzle with six letters
+
+    expect(received).toEqual(expected) // deep equality
+
+    Expected: {"A": 0, "E": 2, "L": 1, "N": 7, "O": 4, "T": 9}
+    Received: null
+
+      43 |       E: 2,
+      44 |     };
+    > 45 |     expect(solve(puzzle)).toEqual(expected);
+         |                           ^
+      46 |   });
+      47 |
+      48 |   test('puzzle with seven letters', () => {
+
+      at Object.toEqual (alphametics.spec.js:45:27)
+
+  ● Solve the alphametics puzzle › puzzle with seven letters
+
+    expect(received).toEqual(expected) // deep equality
+
+    Expected: {"E": 4, "G": 2, "H": 5, "I": 0, "L": 1, "S": 9, "T": 7}
+    Received: null
+
+      57 |       T: 7,
+      58 |     };
+    > 59 |     expect(solve(puzzle)).toEqual(expected);
+         |                           ^
+      60 |   });
+      61 |
+      62 |   test('puzzle with eight letters', () => {
+
+      at Object.toEqual (alphametics.spec.js:59:27)
+
+  ● Solve the alphametics puzzle › puzzle with eight letters
+
+    expect(received).toEqual(expected) // deep equality
+
+    Expected: {"D": 7, "E": 5, "M": 1, "N": 6, "O": 0, "R": 8, "S": 9, "Y": 2}
+    Received: null
+
+      72 |       Y: 2,
+      73 |     };
+    > 74 |     expect(solve(puzzle)).toEqual(expected);
+         |                           ^
+      75 |   });
+      76 |
+      77 |   test('puzzle with ten letters', () => {
+
+      at Object.toEqual (alphametics.spec.js:74:27)
+
+Test Suites: 1 failed, 1 total
+Tests:       3 failed, 6 passed, 9 total
+Snapshots:   0 total
+Time:        0.364 s, estimated 1 s
+Ran all test suites matching ./LICENSE|./alphametics.js|./alphametics.spec.js|./babel.config.js|./node_modules|./package-lock.json|./package.json.

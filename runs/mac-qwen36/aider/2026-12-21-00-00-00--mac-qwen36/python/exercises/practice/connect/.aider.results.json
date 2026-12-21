@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-21-00-00-00--mac-qwen36/python/exercises/practice/connect",
+    "testcase": "connect",
+    "model": "openai/qwen36",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 231.5850887298584,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 9166,
+    "completion_tokens": 11500,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "f4954cff45c0649a272fa364249822e9348fa36f",
+            "0c43ec386c4c19b5428b4df48fb7de99ec3cadb1"
+        ],
+        [
+            "f4954cff45c0649a272fa364249822e9348fa36f",
+            "34d2f3eb6c41f748dcc9ede991544151089ff1b5"
+        ]
+    ]
+}

@@ -1,0 +1,47 @@
+{
+    "testdir": "/benchmarks/2026-12-21-00-00-00--mac-qwen4/cpp/exercises/practice/bank-account",
+    "testcase": "bank-account",
+    "model": "openai/qwen4-35b-a3b",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 659.7102344036102,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 39726,
+    "completion_tokens": 16165,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "b198a87487428db132a7e6375ae1f4d0701dc3b3",
+            "5f66e0a2228ec3e06a81b03cecf18e343fca803b"
+        ],
+        [
+            "b198a87487428db132a7e6375ae1f4d0701dc3b3",
+            "b03dcff679764a2c8d9cc3921a7a48c5059bc514"
+        ],
+        [
+            "b198a87487428db132a7e6375ae1f4d0701dc3b3",
+            "3c21fddb5a6357b3402238fc3677fdeb9515843a"
+        ],
+        [
+            "b198a87487428db132a7e6375ae1f4d0701dc3b3",
+            "322aaf8235d47f795c153ecf8dbaf8e3d6f39396"
+        ],
+        [
+            "b198a87487428db132a7e6375ae1f4d0701dc3b3",
+            "4aaf80709e5835d7d68ed57e0c720d0506eed2db"
+        ]
+    ]
+}

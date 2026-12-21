@@ -1,0 +1,21 @@
+#!/bin/zsh
+# pcllama FILE ALIAS [extra llama-server args]: stop Strata/llama-server on gamingpc, serve C:\models\small\FILE with llama.cpp
+# via the scheduled task "llama.cpp LAN" (survives SSH), same port and API key as Strata; waits until it serves.
+F=$1 A=$2; shift 2
+{ cat <<PS
+\$ErrorActionPreference = 'Continue'
+Stop-ScheduledTask -TaskName 'Strata Qwen4 LAN' -ErrorAction SilentlyContinue
+Stop-ScheduledTask -TaskName 'llama.cpp LAN' -ErrorAction SilentlyContinue
+Get-Process | Where-Object { \$_.Path -like "\$env:LOCALAPPDATA\\Strata\\*" -or \$_.Path -like 'C:\\llama.cpp\\*' } | Stop-Process -Force
+Start-Sleep 3
+\$args = '/c "C:\\llama.cpp\\b13559\\llama-server.exe -m C:\\models\\small\\$F --alias $A --host 0.0.0.0 --port 8081 --api-key-file C:\\llama.cpp\\api-key.txt --jinja -fa on -np 1 $* > C:\\llama.cpp\\server.log 2>&1"'
+\$a = New-ScheduledTaskAction -Execute 'cmd.exe' -Argument \$args
+\$p = New-ScheduledTaskPrincipal -UserId ([Security.Principal.WindowsIdentity]::GetCurrent().Name) -LogonType S4U -RunLevel Limited
+\$s = New-ScheduledTaskSettingsSet -ExecutionTimeLimit 0 -AllowStartIfOnBatteries
+Register-ScheduledTask -TaskName 'llama.cpp LAN' -Action \$a -Principal \$p -Settings \$s -Force | Out-Null
+Start-ScheduledTask -TaskName 'llama.cpp LAN'; 'started $A'
+PS
+} | ${0:A:h}/winps | tail -2
+K=$(<${PC_KEY_FILE:-$HOME/.config/llm-evals/pc.key})
+for i in {1..60}; do curl -sf -m 3 -H "Authorization: Bearer $K" http://${PC_HOST:-gamingpc.local}:8081/v1/models | grep -q "\"$A\"" && { echo "serving $A"; exit 0 }; sleep 3; done
+echo "not ready"; ${0:A:h}/winps <<< 'Get-Content C:\llama.cpp\server.log -Tail 15'; exit 1

@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-21-00-00-00--pc-ornith/cpp/exercises/practice/allergies",
+    "testcase": "allergies",
+    "model": "openai/ornith-1.5-9b",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 495.8298087120056,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 2,
+    "num_user_asks": 4,
+    "num_exhausted_context_windows": 2,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 19587,
+    "completion_tokens": 4793,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "ca4dd1cb8d3f7aad47f2fbb25eba01299b35cce1",
+            "d411c1829a68ff58a99c52fcf51e262c3756b815"
+        ],
+        [
+            "ca4dd1cb8d3f7aad47f2fbb25eba01299b35cce1",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ],
+        [
+            "ca4dd1cb8d3f7aad47f2fbb25eba01299b35cce1",
+            "280b731ec0cd4f67f4dc209c8d4887a2109a9b9f"
+        ],
+        [
+            "ca4dd1cb8d3f7aad47f2fbb25eba01299b35cce1",
+            "51603b79833e86f49b4c86fd34db901c4bc2ecb5"
+        ]
+    ]
+}

@@ -1,0 +1,36 @@
+   Compiling alphametics v1.3.0 (/work/opencode/rust_exercises_practice_alphametics)
+error[E0308]: mismatched types
+  --> src/lib.rs:41:67
+   |
+41 |         if left_first_letters.iter().any(|&letter| assignment.get(letter) == Some(&0)) {
+   |                                                               --- ^^^^^^ expected `&char`, found `char`
+   |                                                               |
+   |                                                               arguments to this method are incorrect
+   |
+note: method defined here
+  --> /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std/src/collections/hash/map.rs:1034:11
+help: consider borrowing here
+   |
+41 |         if left_first_letters.iter().any(|&letter| assignment.get(&letter) == Some(&0)) {
+   |                                                                   +
+
+error[E0308]: mismatched types
+  --> src/lib.rs:77:28
+   |
+72 |     let mut operator = "";
+   |                        -- expected due to this value
+...
+77 |                 operator = c;
+   |                            ^ expected `&str`, found `char`
+
+error[E0599]: no method named `push` found for reference `&str` in the current scope
+  --> src/lib.rs:84:21
+   |
+84 |             current.push(c);
+   |                     ^^^^ method not found in `&str`
+
+Some errors have detailed explanations: E0308, E0599.
+For more information about an error, try `rustc --explain E0308`.
+error: could not compile `alphametics` (lib test) due to 3 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `alphametics` (lib) due to 3 previous errors

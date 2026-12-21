@@ -1,0 +1,9 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-9.0.2, pluggy-1.6.0
+rootdir: /work/opencode/python_exercises_practice_pig-latin
+plugins: huggingface_hub-2.8.0, anyio-4.12.1, cov-7.0.0, env-1.6.0
+collected 22 items
+
+pig_latin_test.py ......................                                 [100%]
+
+============================== 22 passed in 0.02s ==============================

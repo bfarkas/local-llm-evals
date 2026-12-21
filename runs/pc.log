@@ -1,0 +1,486 @@
+started ornith-1.5-9b
+serving ornith-1.5-9b
+02:02:15 pc-ornith suite evalplus
+02:31:41 pc-ornith evalplus: sanitize + evaluate
+02:32:52 pc-ornith Load from ground-truth from /root/.cache/evalplus/fe585eb4df8c88d844eeb463ea4d0302.pkl | Reading samples... |  | 0it [00:00, ?it/s] | 103it [00:00, 506.13it/s] | 164it [00:00, 745.75it/s] |  |   0%|          | 0/164 [00:00<?, ?it/s] |   2%|▏         | 3/164 [00:00<00:08, 18.13it/s] |   3%|▎         | 5/164 [00:00<00:09, 16.69it/s] |   4%|▍         | 7/164 [00:00<00:08, 17.88it/s] |   5%|▌         | 9/164 [00:00<00:08, 17.62it/s] |   7%|▋         | 12/164 [00:00<00:09, 16.39it/s] |   9%|▊         | 14/164 [00:00<00:11, 13.37it/s] |  10%|▉         | 16/164 [00:01<00:26,  5.54it/s] |  11%|█         | 18/164 [00:02<00:23,  6.20it/s] |  12%|█▏        | 20/164 [00:02<00:20,  6.93it/s] |  13%|█▎        | 21/164 [00:02<00:20,  6.88it/s] |  13%|█▎        | 22/164 [00:02<00:19,  7.26it/s] |  14%|█▍        | 23/164 [00:02<00:18,  7.69it/s] |  15%|█▍        | 24/164 [00:02<00:18,  7.73it/s] |  15%|█▌        | 25/164 [00:02<00:18,  7.59it/s] |  16%|█▌        | 26/164 [00:02<00:17,  8.01it/s] |  16%|█▋        | 27/164 [00:03<00:16,  8.13it/s] |  17%|█▋        | 28/164 [00:03<00:16,  8.33it/s] |  18%|█▊        | 29/164 [00:03<00:15,  8.57it/s] |  18%|█▊        | 30/164 [00:03<00:15,  8.79it/s] |  20%|█▉        | 32/164 [00:05<01:15,  1.74it/s] |  20%|██        | 33/164 [00:05<01:00,  2.15it/s] |  21%|██        | 34/164 [00:06<00:57,  2.26it/s] |  21%|██▏       | 35/164 [00:06<00:45,  2.84it/s] |  22%|██▏       | 36/164 [00:07<01:20,  1.59it/s] |  23%|██▎       | 38/164 [00:07<00:48,  2.62it/s] |  24%|██▍       | 40/164 [00:07<00:33,  3.72it/s] |  26%|██▌       | 42/164 [00:08<00:25,  4.85it/s] |  26%|██▌       | 43/164 [00:08<00:22,  5.42it/s] |  27%|██▋       | 44/164 [00:08<00:20,  5.94it/s] |  28%|██▊       | 46/164 [00:08<00:16,  7.18it/s] |  29%|██▉       | 48/164 [00:08<00:14,  7.97it/s] |  30%|██▉       | 49/164 [00:08<00:13,  8.24it/s] |  30%|███       | 50/164 [00:08<00:13,  8.31it/s] |  31%|███       | 51/164 [00:09<00:13,  8.58it/s] |  32%|███▏      | 53/164 [00:09<00:12,  9.23it/s] |  33%|███▎      | 54/164 [00:09<00:11,  9.27it/s] |  34%|███▍      | 56/164 [00:09<00:11,  9.65it/s] |  35%|███▍      | 57/164 [00:09<00:11,  9.62it/s] |  35%|███▌      | 58/164 [00:09<00:11,  9.42it/s] |  37%|███▋      | 60/164 [00:09<00:10,  9.60it/s] |  37%|███▋      | 61/164 [00:10<00:10,  9.57it/s] |  38%|███▊      | 62/164 [00:10<00:10,  9.66it/s] |  39%|███▉      | 64/164 [00:10<00:10,  9.82it/s] |  40%|███▉      | 65/164 [00:10<00:10,  9.80it/s] |  40%|████      | 66/164 [00:10<00:10,  9.48it/s] |  41%|████▏     | 68/164 [00:10<00:09,  9.65it/s] |  42%|████▏     | 69/164 [00:10<00:10,  9.30it/s] |  43%|████▎     | 70/164 [00:11<00:10,  9.28it/s] |  43%|████▎     | 71/164 [00:11<00:09,  9.42it/s] |  45%|████▍     | 73/164 [00:11<00:09,  9.48it/s] |  45%|████▌     | 74/164 [00:11<00:09,  9.34it/s] |  46%|████▋     | 76/164 [00:11<00:09,  9.51it/s] |  48%|████▊     | 78/164 [00:11<00:08,  9.66it/s] |  49%|████▉     | 80/164 [00:11<00:07, 11.61it/s] |  50%|█████     | 82/164 [00:12<00:06, 13.39it/s] |  51%|█████     | 84/164 [00:12<00:05, 13.65it/s] |  52%|█████▏    | 86/164 [00:12<00:06, 11.89it/s] |  54%|█████▎    | 88/164 [00:12<00:06, 11.28it/s] |  55%|█████▍    | 90/164 [00:12<00:06, 10.67it/s] |  56%|█████▌    | 92/164 [00:13<00:06, 10.59it/s] |  57%|█████▋    | 94/164 [00:14<00:24,  2.85it/s] |  59%|█████▊    | 96/164 [00:15<00:22,  3.01it/s] |  59%|█████▉    | 97/164 [00:15<00:19,  3.42it/s] |  60%|█████▉    | 98/164 [00:15<00:17,  3.77it/s] |  61%|██████    | 100/164 [00:16<00:15,  4.06it/s] |  62%|██████▏   | 101/164 [00:16<00:14,  4.45it/s] |  63%|██████▎   | 103/164 [00:16<00:10,  5.65it/s] |  63%|██████▎   | 104/164 [00:16<00:09,  6.04it/s] |  64%|██████▍   | 105/164 [00:16<00:09,  6.44it/s] |  65%|██████▍   | 106/164 [00:16<00:08,  7.05it/s] |  65%|██████▌   | 107/164 [00:16<00:07,  7.53it/s] |  66%|██████▋   | 109/164 [00:17<00:06,  8.70it/s] |  67%|██████▋   | 110/164 [00:17<00:06,  8.88it/s] |  68%|██████▊   | 111/164 [00:17<00:05,  9.01it/s] |  68%|██████▊   | 112/164 [00:17<00:05,  9.08it/s] |  69%|██████▉   | 113/164 [00:17<00:05,  8.60it/s] |  70%|██████▉   | 114/164 [00:17<00:05,  8.66it/s] |  71%|███████   | 116/164 [00:17<00:05,  9.40it/s] |  71%|███████▏  | 117/164 [00:18<00:05,  9.40it/s] |  72%|███████▏  | 118/164 [00:18<00:04,  9.50it/s] |  73%|███████▎  | 120/164 [00:18<00:04, 10.11it/s] |  74%|███████▍  | 122/164 [00:18<00:04, 10.10it/s] |  76%|███████▌  | 124/164 [00:18<00:03, 12.21it/s] |  77%|███████▋  | 127/164 [00:18<00:02, 16.22it/s] |  79%|███████▊  | 129/164 [00:19<00:05,  6.99it/s] |  80%|███████▉  | 131/164 [00:19<00:04,  6.99it/s] |  81%|████████  | 133/164 [00:19<00:04,  7.52it/s] |  82%|████████▏ | 135/164 [00:20<00:03,  7.27it/s] |  84%|████████▎ | 137/164 [00:20<00:03,  8.80it/s] |  85%|████████▍ | 139/164 [00:20<00:02,  9.08it/s] |  86%|████████▌ | 141/164 [00:20<00:02,  9.24it/s] |  87%|████████▋ | 143/164 [00:20<00:02,  9.09it/s] |  88%|████████▊ | 145/164 [00:21<00:02,  6.89it/s] |  89%|████████▉ | 146/164 [00:21<00:02,  6.39it/s] |  90%|█████████ | 148/164 [00:21<00:02,  7.48it/s] |  91%|█████████ | 149/164 [00:21<00:01,  7.66it/s] |  91%|█████████▏| 150/164 [00:21<00:01,  7.96it/s] |  92%|█████████▏| 151/164 [00:22<00:01,  8.35it/s] |  93%|█████████▎| 152/164 [00:22<00:01,  8.47it/s] |  94%|█████████▍| 154/164 [00:22<00:01,  9.16it/s] |  95%|█████████▌| 156/164 [00:22<00:00,  9.83it/s] |  96%|█████████▋| 158/164 [00:22<00:00, 10.06it/s] |  98%|█████████▊| 160/164 [00:22<00:00, 10.09it/s] |  99%|█████████▉| 162/164 [00:23<00:00,  9.63it/s] | 100%|██████████| 164/164 [00:26<00:00,  1.71it/s] | 100%|██████████| 164/164 [00:26<00:00,  6.20it/s] | humaneval (base tests) | pass@1:	0.817 | humaneval+ (base + extra tests) | pass@1:	0.774
+02:32:52 pc-ornith evalplus: no results file 
+02:32:52 pc-ornith suite opencode
+02:35:49 pc-ornith opencode python/exercises/practice/pig-latin pass rc=0
+02:38:33 pc-ornith opencode javascript/exercises/practice/alphametics pass rc=0
+02:43:30 pc-ornith opencode go/exercises/practice/bottle-song pass rc=0
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51994)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+02:55:31 pc-ornith opencode rust/exercises/practice/alphametics fail rc=124
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 52021)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+03:07:48 pc-ornith opencode java/exercises/practice/forth fail rc=124
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 52064)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+03:19:49 pc-ornith opencode cpp/exercises/practice/allergies fail rc=124
+03:19:49 pc-ornith suite aider
+03:26:00 pc-ornith aider python/exercises/practice/connect fail
+03:32:12 pc-ornith aider javascript/exercises/practice/alphametics fail
+03:34:17 pc-ornith aider go/exercises/practice/bottle-song pass
+03:40:26 pc-ornith aider rust/exercises/practice/alphametics fail
+03:46:43 pc-ornith aider java/exercises/practice/forth fail
+03:55:13 pc-ornith aider cpp/exercises/practice/allergies pass
+03:58:59 pc-ornith aider python/exercises/practice/pig-latin pass
+04:05:09 pc-ornith aider javascript/exercises/practice/bowling fail
+04:11:12 pc-ornith aider go/exercises/practice/bowling fail
+04:17:32 pc-ornith aider rust/exercises/practice/decimal fail
+04:17:32 pc-ornith aider: time budget used up
+04:17:33 pc-ornith done
+started strata
+serving strata qwen3.6
+04:21:37 pc-qwen36 suite evalplus
+04:44:56 pc-qwen36 evalplus: sanitize + evaluate
+04:45:57 pc-qwen36 Load from ground-truth from /root/.cache/evalplus/fe585eb4df8c88d844eeb463ea4d0302.pkl | Reading samples... |  | 0it [00:00, ?it/s] | 103it [00:00, 582.27it/s] | 164it [00:00, 867.80it/s] |  |   0%|          | 0/164 [00:00<?, ?it/s] |   1%|          | 2/164 [00:00<00:15, 10.77it/s] |   2%|▏         | 4/164 [00:00<00:11, 13.57it/s] |   4%|▎         | 6/164 [00:00<00:12, 12.63it/s] |   5%|▌         | 9/164 [00:00<00:09, 15.59it/s] |   7%|▋         | 11/164 [00:00<00:10, 15.27it/s] |   8%|▊         | 13/164 [00:00<00:09, 15.48it/s] |   9%|▉         | 15/164 [00:01<00:15,  9.47it/s] |  10%|█         | 17/164 [00:02<00:36,  4.06it/s] |  12%|█▏        | 19/164 [00:02<00:28,  5.00it/s] |  12%|█▏        | 20/164 [00:02<00:26,  5.43it/s] |  13%|█▎        | 21/164 [00:02<00:25,  5.60it/s] |  14%|█▍        | 23/164 [00:03<00:20,  6.72it/s] |  15%|█▍        | 24/164 [00:04<00:49,  2.81it/s] |  15%|█▌        | 25/164 [00:04<00:43,  3.23it/s] |  16%|█▋        | 27/164 [00:04<00:31,  4.39it/s] |  17%|█▋        | 28/164 [00:04<00:27,  4.98it/s] |  18%|█▊        | 30/164 [00:04<00:21,  6.18it/s] |  20%|█▉        | 32/164 [00:06<00:48,  2.71it/s] |  20%|██        | 33/164 [00:06<00:41,  3.15it/s] |  21%|██        | 34/164 [00:06<00:44,  2.92it/s] |  22%|██▏       | 36/164 [00:07<00:29,  4.37it/s] |  23%|██▎       | 38/164 [00:07<00:23,  5.35it/s] |  24%|██▍       | 39/164 [00:08<00:42,  2.92it/s] |  24%|██▍       | 40/164 [00:08<00:36,  3.44it/s] |  26%|██▌       | 42/164 [00:08<00:25,  4.77it/s] |  27%|██▋       | 44/164 [00:08<00:19,  6.15it/s] |  28%|██▊       | 46/164 [00:08<00:15,  7.52it/s] |  29%|██▉       | 48/164 [00:08<00:13,  8.65it/s] |  30%|███       | 50/164 [00:09<00:12,  9.33it/s] |  32%|███▏      | 52/164 [00:09<00:10, 10.36it/s] |  33%|███▎      | 54/164 [00:09<00:10, 10.89it/s] |  34%|███▍      | 56/164 [00:09<00:09, 11.51it/s] |  35%|███▌      | 58/164 [00:09<00:09, 11.72it/s] |  37%|███▋      | 60/164 [00:09<00:08, 12.53it/s] |  38%|███▊      | 62/164 [00:10<00:08, 11.94it/s] |  39%|███▉      | 64/164 [00:10<00:08, 11.71it/s] |  40%|████      | 66/164 [00:10<00:08, 11.36it/s] |  41%|████▏     | 68/164 [00:10<00:08, 11.40it/s] |  43%|████▎     | 70/164 [00:10<00:08, 11.08it/s] |  44%|████▍     | 72/164 [00:10<00:08, 11.04it/s] |  45%|████▌     | 74/164 [00:11<00:08, 10.74it/s] |  46%|████▋     | 76/164 [00:11<00:07, 11.37it/s] |  48%|████▊     | 79/164 [00:11<00:05, 14.64it/s] |  49%|████▉     | 81/164 [00:11<00:05, 15.76it/s] |  51%|█████     | 83/164 [00:11<00:04, 16.59it/s] |  52%|█████▏    | 85/164 [00:11<00:05, 14.99it/s] |  53%|█████▎    | 87/164 [00:11<00:05, 13.42it/s] |  54%|█████▍    | 89/164 [00:12<00:06, 12.17it/s] |  55%|█████▌    | 91/164 [00:12<00:06, 11.91it/s] |  57%|█████▋    | 93/164 [00:12<00:06, 11.59it/s] |  58%|█████▊    | 95/164 [00:14<00:24,  2.77it/s] |  59%|█████▊    | 96/164 [00:14<00:22,  3.08it/s] |  60%|█████▉    | 98/164 [00:14<00:16,  3.92it/s] |  61%|██████    | 100/164 [00:15<00:15,  4.21it/s] |  62%|██████▏   | 101/164 [00:15<00:13,  4.66it/s] |  63%|██████▎   | 103/164 [00:15<00:10,  5.83it/s] |  64%|██████▍   | 105/164 [00:15<00:07,  7.62it/s] |  65%|██████▌   | 107/164 [00:15<00:06,  9.45it/s] |  66%|██████▋   | 109/164 [00:15<00:04, 11.27it/s] |  69%|██████▉   | 113/164 [00:16<00:03, 14.31it/s] |  71%|███████   | 116/164 [00:16<00:02, 17.34it/s] |  73%|███████▎  | 119/164 [00:16<00:02, 17.19it/s] |  74%|███████▍  | 122/164 [00:16<00:02, 19.74it/s] |  76%|███████▌  | 125/164 [00:16<00:02, 19.20it/s] |  78%|███████▊  | 128/164 [00:17<00:04,  8.36it/s] |  80%|███████▉  | 131/164 [00:17<00:03,  8.54it/s] |  81%|████████  | 133/164 [00:18<00:03,  8.52it/s] |  82%|████████▏ | 135/164 [00:18<00:03,  8.51it/s] |  84%|████████▎ | 137/164 [00:18<00:03,  8.80it/s] |  85%|████████▍ | 139/164 [00:22<00:15,  1.65it/s] |  85%|████████▌ | 140/164 [00:22<00:13,  1.73it/s] |  86%|████████▌ | 141/164 [00:22<00:11,  2.04it/s] |  87%|████████▋ | 142/164 [00:23<00:08,  2.45it/s] |  87%|████████▋ | 143/164 [00:23<00:07,  2.96it/s] |  88%|████████▊ | 145/164 [00:23<00:04,  4.19it/s] |  89%|████████▉ | 146/164 [00:23<00:03,  4.72it/s] |  90%|█████████ | 148/164 [00:23<00:02,  5.96it/s] |  91%|█████████ | 149/164 [00:23<00:02,  6.47it/s] |  91%|█████████▏| 150/164 [00:23<00:02,  6.80it/s] |  92%|█████████▏| 151/164 [00:24<00:01,  7.04it/s] |  93%|█████████▎| 152/164 [00:24<00:01,  7.30it/s] |  94%|█████████▍| 154/164 [00:24<00:01,  8.59it/s] |  95%|█████████▌| 156/164 [00:24<00:00,  9.48it/s] |  96%|█████████▌| 157/164 [00:24<00:00,  9.21it/s] |  96%|█████████▋| 158/164 [00:24<00:00,  9.22it/s] |  97%|█████████▋| 159/164 [00:24<00:00,  9.21it/s] |  98%|█████████▊| 160/164 [00:24<00:00,  9.04it/s] |  98%|█████████▊| 161/164 [00:25<00:00,  8.47it/s] |  99%|█████████▉| 162/164 [00:25<00:00,  8.41it/s] |  99%|█████████▉| 163/164 [00:25<00:00,  8.25it/s] | 100%|██████████| 164/164 [00:27<00:00,  1.39it/s] | 100%|██████████| 164/164 [00:27<00:00,  5.96it/s] | humaneval (base tests) | pass@1:	0.976 | humaneval+ (base + extra tests) | pass@1:	0.915
+04:45:57 pc-qwen36 evalplus: no results file 
+04:45:57 pc-qwen36 suite opencode
+04:57:17 pc-qwen36 opencode python/exercises/practice/pig-latin pass rc=0
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53197)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53215)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+05:09:19 pc-qwen36 opencode javascript/exercises/practice/alphametics fail rc=124
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53224)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+05:11:22 pc-qwen36 opencode go/exercises/practice/bottle-song pass rc=0
+05:23:26 pc-qwen36 opencode rust/exercises/practice/alphametics pass rc=124
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53270)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53323)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+05:35:56 pc-qwen36 opencode java/exercises/practice/forth fail rc=124
+05:45:20 pc-qwen36 opencode cpp/exercises/practice/allergies pass rc=0
+05:45:20 pc-qwen36 suite aider
+05:54:20 pc-qwen36 aider python/exercises/practice/connect pass
+06:05:22 pc-qwen36 aider javascript/exercises/practice/alphametics fail
+06:07:59 pc-qwen36 aider go/exercises/practice/bottle-song pass
+06:20:06 pc-qwen36 aider rust/exercises/practice/alphametics fail
+06:32:31 pc-qwen36 aider java/exercises/practice/forth fail
+06:32:31 pc-qwen36 aider: time budget used up
+06:32:31 pc-qwen36 done
+started sera-8b
+serving sera-8b
+06:32:55 pc-sera suite evalplus
+07:38:07 pc-sera evalplus: sanitize + evaluate
+07:39:03 pc-sera Load from ground-truth from /root/.cache/evalplus/fe585eb4df8c88d844eeb463ea4d0302.pkl | Reading samples... |  | 0it [00:00, ?it/s] | 164it [00:00, 1840.63it/s] |  |   0%|          | 0/164 [00:00<?, ?it/s] |   1%|          | 2/164 [00:00<00:08, 18.05it/s] |   2%|▏         | 4/164 [00:00<00:10, 15.65it/s] |   4%|▍         | 7/164 [00:00<00:08, 19.50it/s] |   7%|▋         | 11/164 [00:00<00:06, 24.28it/s] |   9%|▊         | 14/164 [00:00<00:05, 25.93it/s] |  10%|█         | 17/164 [00:01<00:17,  8.47it/s] |  12%|█▏        | 19/164 [00:01<00:19,  7.46it/s] |  13%|█▎        | 21/164 [00:01<00:17,  8.21it/s] |  14%|█▍        | 23/164 [00:02<00:15,  9.32it/s] |  15%|█▌        | 25/164 [00:02<00:17,  7.74it/s] |  16%|█▋        | 27/164 [00:02<00:15,  8.80it/s] |  18%|█▊        | 29/164 [00:02<00:14,  9.38it/s] |  19%|█▉        | 31/164 [00:02<00:12, 10.52it/s] |  20%|██        | 33/164 [00:03<00:11, 11.58it/s] |  21%|██▏       | 35/164 [00:03<00:10, 11.94it/s] |  23%|██▎       | 37/164 [00:04<00:28,  4.50it/s] |  23%|██▎       | 38/164 [00:04<00:25,  4.96it/s] |  24%|██▍       | 39/164 [00:04<00:29,  4.25it/s] |  25%|██▌       | 41/164 [00:04<00:21,  5.62it/s] |  26%|██▌       | 42/164 [00:05<00:26,  4.52it/s] |  27%|██▋       | 44/164 [00:05<00:19,  6.07it/s] |  28%|██▊       | 46/164 [00:05<00:15,  7.60it/s] |  29%|██▉       | 48/164 [00:05<00:12,  9.02it/s] |  30%|███       | 50/164 [00:08<01:00,  1.88it/s] |  32%|███▏      | 52/164 [00:08<00:43,  2.58it/s] |  33%|███▎      | 54/164 [00:08<00:31,  3.48it/s] |  34%|███▍      | 56/164 [00:09<00:23,  4.53it/s] |  35%|███▌      | 58/164 [00:09<00:19,  5.51it/s] |  37%|███▋      | 60/164 [00:09<00:15,  6.79it/s] |  38%|███▊      | 62/164 [00:09<00:13,  7.84it/s] |  39%|███▉      | 64/164 [00:09<00:11,  8.97it/s] |  40%|████      | 66/164 [00:09<00:09,  9.95it/s] |  41%|████▏     | 68/164 [00:09<00:08, 10.87it/s] |  43%|████▎     | 70/164 [00:10<00:08, 11.38it/s] |  44%|████▍     | 72/164 [00:10<00:07, 12.03it/s] |  45%|████▌     | 74/164 [00:10<00:07, 12.57it/s] |  46%|████▋     | 76/164 [00:10<00:06, 13.39it/s] |  48%|████▊     | 78/164 [00:10<00:06, 13.49it/s] |  49%|████▉     | 80/164 [00:10<00:06, 13.14it/s] |  50%|█████     | 82/164 [00:10<00:06, 12.94it/s] |  51%|█████     | 84/164 [00:13<00:36,  2.22it/s] |  52%|█████▏    | 85/164 [00:13<00:30,  2.57it/s] |  52%|█████▏    | 86/164 [00:13<00:26,  2.99it/s] |  54%|█████▎    | 88/164 [00:14<00:18,  4.09it/s] |  54%|█████▍    | 89/164 [00:14<00:16,  4.66it/s] |  55%|█████▌    | 91/164 [00:14<00:12,  6.05it/s] |  57%|█████▋    | 93/164 [00:14<00:09,  7.33it/s] |  58%|█████▊    | 95/164 [00:17<00:38,  1.78it/s] |  59%|█████▊    | 96/164 [00:17<00:36,  1.87it/s] |  60%|█████▉    | 98/164 [00:17<00:23,  2.75it/s] |  62%|██████▏   | 101/164 [00:17<00:14,  4.46it/s] |  63%|██████▎   | 103/164 [00:18<00:10,  5.74it/s] |  65%|██████▍   | 106/164 [00:18<00:07,  7.94it/s] |  67%|██████▋   | 110/164 [00:18<00:04, 11.77it/s] |  70%|██████▉   | 114/164 [00:18<00:03, 14.98it/s] |  72%|███████▏  | 118/164 [00:18<00:02, 17.58it/s] |  74%|███████▍  | 122/164 [00:18<00:02, 20.61it/s] |  77%|███████▋  | 126/164 [00:18<00:01, 23.91it/s] |  79%|███████▊  | 129/164 [00:19<00:02, 12.88it/s] |  80%|████████  | 132/164 [00:19<00:02, 11.75it/s] |  82%|████████▏ | 134/164 [00:19<00:02, 11.37it/s] |  83%|████████▎ | 136/164 [00:20<00:02, 10.95it/s] |  84%|████████▍ | 138/164 [00:20<00:02, 11.69it/s] |  85%|████████▌ | 140/164 [00:20<00:02,  9.72it/s] |  87%|████████▋ | 142/164 [00:20<00:02,  9.20it/s] |  88%|████████▊ | 144/164 [00:20<00:01, 10.03it/s] |  89%|████████▉ | 146/164 [00:21<00:01, 11.33it/s] |  90%|█████████ | 148/164 [00:23<00:05,  2.87it/s] |  91%|█████████▏| 150/164 [00:23<00:03,  3.75it/s] |  93%|█████████▎| 152/164 [00:23<00:02,  4.83it/s] |  95%|█████████▍| 155/164 [00:23<00:01,  6.86it/s] |  96%|█████████▌| 157/164 [00:23<00:00,  8.32it/s] |  97%|█████████▋| 159/164 [00:23<00:00,  9.59it/s] |  98%|█████████▊| 161/164 [00:23<00:00, 10.69it/s] |  99%|█████████▉| 163/164 [00:23<00:00, 12.05it/s] | 100%|██████████| 164/164 [00:25<00:00,  6.46it/s] | humaneval (base tests) | pass@1:	0.872 | humaneval+ (base + extra tests) | pass@1:	0.805
+07:39:03 pc-sera evalplus: no results file 
+07:39:03 pc-sera suite opencode
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54349)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+07:51:04 pc-sera opencode python/exercises/practice/pig-latin fail rc=124
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54402)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+08:03:06 pc-sera opencode javascript/exercises/practice/alphametics fail rc=124
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54391)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54426)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+08:15:09 pc-sera opencode go/exercises/practice/bottle-song fail rc=124
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54455)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54439)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54465)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+08:27:10 pc-sera opencode rust/exercises/practice/alphametics fail rc=124
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54486)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54468)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54497)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54511)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+08:39:21 pc-sera opencode java/exercises/practice/forth fail rc=124
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54506)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 442, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54532)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/http/server.py", line 428, in handle_one_request
+    method()
+  File "./bin/proxy.py", line 105, in _forward
+    self.wfile.write(b"%x\r\n%s\r\n" % (len(data), data)); self.wfile.flush()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.16/Frameworks/Python.framework/Versions/3.11/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+08:51:21 pc-sera opencode cpp/exercises/practice/allergies fail rc=124
+08:51:21 pc-sera suite aider
+08:51:21 pc-sera aider: time budget used up
+08:51:21 pc-sera done
+started ornith-1.5-9b
+serving ornith-1.5-9b
+08:51:42 PC DONE

@@ -1,0 +1,22 @@
+--- FAIL: TestRecite (0.00s)
+    --- FAIL: TestRecite/first_generic_verse (0.00s)
+panic: Please implement the Recite function [recovered]
+	panic: Please implement the Recite function
+
+goroutine 19 [running]:
+testing.tRunner.func1.2({0x11d080, 0x172ba0})
+	/usr/local/go/src/testing/testing.go:1545 +0x1c4
+testing.tRunner.func1()
+	/usr/local/go/src/testing/testing.go:1548 +0x360
+panic({0x11d080?, 0x172ba0?})
+	/usr/local/go/src/runtime/panic.go:914 +0x218
+bottlesong.Recite(...)
+	/work/opencode/go_exercises_practice_bottle-song/bottle_song.go:4
+bottlesong.TestRecite.func1(0x0?)
+	/work/opencode/go_exercises_practice_bottle-song/bottle_song_test.go:13 +0x30
+testing.tRunner(0x400009c9c0, 0x4000082220)
+	/usr/local/go/src/testing/testing.go:1595 +0xe8
+created by testing.(*T).Run in goroutine 18
+	/usr/local/go/src/testing/testing.go:1648 +0x33c
+FAIL	bottlesong	0.003s
+FAIL

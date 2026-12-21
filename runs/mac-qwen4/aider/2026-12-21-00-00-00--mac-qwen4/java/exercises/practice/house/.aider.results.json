@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-21-00-00-00--mac-qwen4/java/exercises/practice/house",
+    "testcase": "house",
+    "model": "openai/qwen4-35b-a3b",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 141.57057762145996,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 11738,
+    "completion_tokens": 4215,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "b198a87487428db132a7e6375ae1f4d0701dc3b3",
+            "147b95cd9a373646084d9daff640f59ee214223a"
+        ],
+        [
+            "b198a87487428db132a7e6375ae1f4d0701dc3b3",
+            "a5b96af41d49023b469fef2e8359876d75845516"
+        ]
+    ]
+}

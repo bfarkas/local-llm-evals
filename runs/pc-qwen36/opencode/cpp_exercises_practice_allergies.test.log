@@ -1,0 +1,11 @@
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /work/opencode/cpp_exercises_practice_allergies/build
+Consolidate compiler generated dependencies of target allergies
+[ 25%] Building CXX object CMakeFiles/allergies.dir/allergies_test.cpp.o
+[ 50%] Linking CXX executable allergies
+[100%] Built target allergies
+===============================================================================
+All tests passed (50 assertions in 50 test cases)
+
+[100%] Built target test_allergies

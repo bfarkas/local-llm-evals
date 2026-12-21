@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-21-00-00-00--pc-qwen36/javascript/exercises/practice/alphametics",
+    "testcase": "alphametics",
+    "model": "openai/qwen3.6-35b-a3b-custom-qwen3-6-ud-q2-k-xl",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 517.3818416595459,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 7418,
+    "completion_tokens": 14226,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "3b66cab6815565d7c609d888c9af6b1bc798bdc6",
+            "55b9f141471e512aca1f91d4878af2f6ebb650f3"
+        ],
+        [
+            "3b66cab6815565d7c609d888c9af6b1bc798bdc6",
+            "d92a4a5105aaf11abf82df73692c51c8aaed8053"
+        ]
+    ]
+}

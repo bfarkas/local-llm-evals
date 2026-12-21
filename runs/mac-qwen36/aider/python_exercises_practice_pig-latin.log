@@ -1,0 +1,633 @@
+Warning: Input is not a terminal (fd=0).
+model_metadata_files_loaded: [PosixPath('/aider/aider/resources/model-metadata.json')]
+main_model.max_chat_history_tokens: 1024
+main_model: openai/qwen36
+edit_format: diff
+fnames: /benchmarks/2026-12-21-00-00-00--mac-qwen36/python/exercises/practice/pig-latin/pig_latin.py
+coder.ignore_mentions: {'.docs/instructions.md', 'pig_latin_test.py', '.meta/config.json', '.meta/example.py', '.meta/template.j2', '.meta/tests.toml', '.docs/introduction.md', 'CMakeLists.txt', 'Cargo.toml'}
+Aider v0.86.3.dev+less
+Model: openai/qwen36 with diff edit format
+Git repo: none
+Repo-map: disabled
+Added pig_latin.py to the chat.
+
+--------------
+► **THINKING**
+
+The user wants to implement the `translate` function in `pig_latin.py` according
+to the provided rules for Pig Latin translation.
+
+Let's break down the rules:
+Rule 1: Starts with vowel, "xr", or "yt" -> add "ay" to end.
+Rule 2: Starts with consonants -> move consonants to end, add "ay".
+Rule 3: Starts with consonants followed by "qu" -> move consonants + "qu" to 
+end, add "ay".
+Rule 4: Starts with consonants followed by "y" -> move consonants before "y" to 
+end, add "ay".
+
+Wait, the rules have an order of precedence or need to be combined carefully.
+Actually, the standard Pig Latin rules usually process a word by finding the 
+"split point" where the initial consonant cluster ends.
+Let's define vowels: `aeiou`
+Rule 1: if word starts with vowel sound (vowel, xr, yt), split point is 0.
+Rule 3: if word starts with consonants followed by "qu", the "qu" acts as part 
+of the consonant cluster to move. So split point is after "qu".
+Rule 4: if word starts with consonants followed by "y", the "y" acts as a vowel 
+sound, so split point is at "y". But "y" is only a vowel if it's not the first 
+letter? The rule says "starts with one or more consonants followed by 'y'". So 
+if first char is consonant and second is 'y', split at 1. If first two are 
+consonants and third is 'y', split at 2.
+Rule 2: default consonant cluster. Split at the first vowel.
+
+Let's refine the logic for a single word:
+We need to find the index `i` where the initial consonant cluster ends.
+Vowels: `aeiou`
+Check Rule 1 first: if word starts with vowel, or "xr", or "yt", then `i = 0`.
+Otherwise, scan the word to find the first vowel sound.
+But "qu" after consonants moves together. So if we see "qu", it's part of the 
+consonant cluster.
+"y" acts as a vowel if it's not at index 0.
+So, iterate through the word.
+If char is vowel (a, e, i, o, u), stop. `i` is current index.
+If char is 'y' and index > 0, stop. `i` is current index.
+If char is 'q' and next is 'u', skip 2. (Because "qu" moves with consonants)
+Otherwise, continue.
+If we reach the end without finding a vowel sound, `i` is len(word). (Though 
+usually there's at least one vowel sound or it's all consonants, but Pig Latin 
+usually handles it by moving all to end).
+
+Wait, let's test this logic against examples:
+"apple" -> starts with 'a' (vowel) -> i=0 -> "appleay"
+"xray" -> starts with "xr" -> i=0 -> "xrayay"
+"yttria" -> starts with "yt" -> i=0 -> "yttriaay"
+"pig" -> 'p' (consonant), 'i' (vowel) -> i=1 -> "ig" + "p" + "ay" -> "igpay"
+"chair" -> 'c', 'h' (consonants), 'a' (vowel) -> i=2 -> "air" + "ch" + "ay" -> 
+"airchay"
+"thrush" -> 't', 'h', 'r' (consonants), 'u' (vowel) -> i=3 -> "ush" + "thr" + 
+"ay" -> "ushthray"
+"quick" -> 'q', 'u' -> "qu" moves together. So skip 'q', 'u'. Next is 'i' 
+(vowel) -> i=2 -> "ick" + "qu" + "ay" -> "ickquay"
+"square" -> 's' (consonant), 'q', 'u' -> "qu" moves together. Next is 'a' 
+(vowel) -> i=3 -> "are" + "squ" + "ay" -> "aresquay"
+"my" -> 'm' (consonant), 'y' (index 1 > 0, acts as vowel) -> i=1 -> "y" + "m" + 
+"ay" -> "ymay"
+"rhythm" -> 'r', 'h', 'y' (index 2 > 0, acts as vowel) -> i=2 -> "ythm" + "rh" +
+"ay" -> "ythmrhay"
+
+This logic seems solid. Let's formalize it:
+```python
+def translate_word(word):
+    vowels = "aeiou"
+    if word.startswith(vowels) or word.startswith("xr") or 
+word.startswith("yt"):
+        return word + "ay"
+    
+    i = 0
+    while i < len(word):
+        if word[i] in vowels:
+            break
+        if word[i] == 'y' and i > 0:
+            break
+        if word[i] == 'q' and i + 1 < len(word) and word[i+1] == 'u':
+            i += 2
+            continue
+        i += 1
+        
+    return word[i:] + word[:i] + "ay"
+```
+
+Wait, what about "squ"? 's' is consonant. 'q' followed by 'u' -> skip 2. So `i` 
+becomes 2. Next char is 'a' (vowel) -> break. `i=2`. `word[2:]` is "are", 
+`word[:2]` is "sq". Result "aresquay". Correct.
+What about "qu"? 'q' followed by 'u' -> skip 2. `i` becomes 2. If word is 
+"quack", `i=2`, next is 'a' -> break. `word[2:]`="ack", `word[:2]`="qu". 
+"ackquay". Correct.
+What about "rhythm"? 'r' (i=0), 'h' (i=1), 'y' (i=2, >0) -> break. `i=2`. 
+`word[2:]`="ythm", `word[:2]`="rh". "ythmrhay". Correct.
+What about "my"? 'm' (i=0), 'y' (i=1, >0) -> break. `i=1`. `word[1:]`="y", 
+`word[:1]`="m". "ymay". Correct.
+What about "yttria"? Handled by Rule 1 check.
+What about "xray"? Handled by Rule 1 check.
+What about "apple"? Handled by Rule 1 check.
+
+One edge case: "yt" or "xr" at start should be handled by Rule 1. My `if` covers
+it.
+What if a word is just "rhythm"? Handled.
+What if a word has no vowels? e.g., "rhythm" has 'y'. What about "shh"? All 
+consonants. Loop finishes, `i` becomes 3. `word[3:]`="", `word[:3]`="shh". 
+"shhshhay"? Wait, "shh" -> "shhshhay"? That seems wrong. But Pig Latin usually 
+assumes words have vowels or 'y'. The tests probably don't include words with no
+vowels. If they do, moving all to end + "ay" is standard.
+
+Let's check the exact wording of Rule 4: "If a word starts with one or more 
+consonants followed by "y", first move the consonants preceding the "y"to the 
+end of the word, and then add an "ay" sound to the end of the word."
+This implies 'y' acts as a vowel only when preceded by consonants. My logic `if 
+word[i] == 'y' and i > 0: break` covers this.
+
+Wait, what about "qu" rule? Rule 3 says: "If a word starts with zero or more 
+consonants followed by "qu", first move those consonants (if any) and the "qu" 
+part to the end of the word..."
+My logic handles "qu" by skipping it when encountered after consonants or at 
+start. But what if "qu" is at the start? "quick" -> 'q' at i=0, next is 'u'. `i`
+becomes 2. Next is 'i' (vowel) -> break. `i=2`. Correct.
+What if "squ"? 's' at i=0. 'q' at i=1, next 'u'. `i` becomes 3. Next is 'a' 
+(vowel) -> break. `i=3`. Correct.
+What if "quay"? 'q' at i=0, next 'u'. `i` becomes 2. Next 'a' (vowel) -> break. 
+`i=2`. `word[2:]`="ay", `word[:2]`="qu". "ayquay". Correct.
+
+One detail: `word[i] == 'q' and i + 1 < len(word) and word[i+1] == 'u'`
+This works. But we need to be careful about the order of checks.
+Actually, the standard way to implement this in Python for this exercise is 
+often:
+```python
+def translate_word(word):
+    vowels = "aeiou"
+    if word[0] in vowels or word.startswith("xr") or word.startswith("yt"):
+        return word + "ay"
+    
+    i = 0
+    while i < len(word):
+        if word[i] in vowels:
+            break
+        if word[i] == 'y' and i > 0:
+            break
+        if word[i] == 'q' and i + 1 < len(word) and word[i+1] == 'u':
+            i += 2
+            continue
+        i += 1
+    return word[i:] + word[:i] + "ay"
+```
+
+Wait, there's a subtle bug in my logic: if `word[i] == 'q'` and next is 'u', I 
+do `i += 2` and `continue`. This skips checking if `i` is now at a vowel or 'y'.
+But the `while` loop will check it in the next iteration. That's fine.
+But what if the word is "qu"? `i` becomes 2. Loop ends. Returns "qu" + "" + "ay"
+-> "quay". Correct.
+What if word is "squ"? `i` starts 0 ('s'), `i` becomes 1. Next iter: 
+`word[1]`='q', next='u', `i` becomes 3. Loop ends. Returns "squ" + "" + "ay" -> 
+"squay". Correct.
+
+Let's test "rhythm":
+i=0, 'r' not vowel, not 'y', not 'q'. i=1
+i=1, 'h' not vowel, not 'y', not 'q'. i=2
+i=2, 'y' is 'y' and i>0 -> break. i=2.
+Returns "ythm" + "rh" + "ay" -> "ythmrhay". Correct.
+
+Let's test "my":
+i=0, 'm' -> i=1
+i=1, 'y' -> break. i=1.
+Returns "y" + "m" + "ay" -> "ymay". Correct.
+
+Let's test "quick":
+i=0, 'q', next 'u' -> i=2, continue
+i=2, 'i' is vowel -> break. i=2.
+Returns "ick" + "qu" + "ay" -> "ickquay". Correct.
+
+Let's test "square":
+i=0, 's' -> i=1
+i=1, 'q', next 'u' -> i=3, continue
+i=3, 'a' is vowel -> break. i=3.
+Returns "are" + "squ" + "ay" -> "aresquay". Correct.
+
+One thing: `word.startswith("xr")` and `word.startswith("yt")` should be checked
+carefully. The rule says: "starts with "xr" or "yt"". My check 
+`word.startswith("xr")` works.
+
+Wait, what about "yttria"? `word.startswith("yt")` is True. Returns "yttriaay". 
+Correct.
+What about "xray"? `word.startswith("xr")` is True. Returns "xrayay". Correct.
+
+Is there any case where `word[0] in vowels` overlaps with `xr` or `yt`? No.
+What about "apple"? `word[0] in vowels` -> True. Returns "appleay". Correct.
+
+One minor point: `word[0] in vowels` might raise IndexError if word is empty, 
+but Pig Latin tests usually don't pass empty strings. We can assume non-empty 
+words.
+
+The `translate` function should handle a string that may contain multiple words.
+The instructions say "translate text from English to Pig Latin." Usually, this 
+means splitting by spaces and translating each word, then joining.
+Let's check typical Exercism tests for Pig Latin: they pass single words or 
+sentences.
+So `translate(text)` should do:
+```python
+def translate(text):
+    return " ".join(translate_word(w) for w in text.split())
+```
+
+Let's put it together in `pig_latin.py`.
+
+```python
+def translate(text):
+    def translate_word(word):
+        vowels = "aeiou"
+        if word[0] in vowels or word.startswith("xr") or word.startswith("yt"):
+            return word + "ay"
+        
+        i = 0
+        while i < len(word):
+            if word[i] in vowels:
+                break
+            if word[i] == 'y' and i > 0:
+                break
+            if word[i] == 'q' and i + 1 < len(word) and word[i+1] == 'u':
+                i += 2
+                continue
+            i += 1
+        return word[i:] + word[:i] + "ay"
+
+    return " ".join(translate_word(w) for w in text.split())
+```
+
+Wait, should `translate_word` be defined inside or outside? Doesn't matter much.
+I'll put it outside or just inline the logic. But defining it inside `translate`
+or as a helper is fine. I'll keep it simple.
+
+Let's double check Rule 3: "If a word starts with zero or more consonants 
+followed by "qu", first move those consonants (if any) and the "qu" part to the 
+end of the word, and then add an "ay" sound to the end of the word."
+My logic handles "qu" as part of the consonant cluster to move. This matches.
+
+Rule 4: "If a word starts with one or more consonants followed by "y", first 
+move the consonants preceding the "y"to the end of the word, and then add an 
+"ay" sound to the end of the word."
+My logic handles 'y' as a vowel when `i > 0`. This matches.
+
+One potential issue: `word[0] in vowels` check might fail if `word` is empty, 
+but `text.split()` won't produce empty strings.
+What about punctuation? The problem statement doesn't mention punctuation 
+handling, so we assume clean words.
+
+Let's test "rhythm" manually again.
+`word` = "rhythm"
+i=0: 'r' not vowel, not 'y', not 'q'. i=1
+i=1: 'h' not vowel, not 'y', not 'q'. i=2
+i=2: 'y' is 'y' and i>0 -> break. i=2.
+Returns "ythm" + "rh" + "ay" -> "ythmrhay". Correct.
+
+Test "squ":
+i=0: 's' -> i=1
+i=1: 'q', next 'u' -> i=3, continue
+i=3: loop ends.
+Returns "squ" + "" + "ay" -> "squay". Correct.
+
+Test "qu":
+i=0: 'q', next 'u' -> i=2, continue
+i=2: loop ends.
+Returns "qu" + "" + "ay" -> "quay". Correct.
+
+Test "my":
+i=0: 'm' -> i=1
+i=1: 'y' -> break. i=1.
+Returns "y" + "m" + "ay" -> "ymay". Correct.
+
+Test "yttria":
+`word.startswith("yt")` -> True. Returns "yttriaay". Correct.
+
+Test "xray":
+`word.startswith("xr")` -> True. Returns "xrayay". Correct.
+
+Test "apple":
+`word[0] in vowels` -> True. Returns "appleay". Correct.
+
+Test "chair":
+i=0: 'c' -> i=1
+i=1: 'h' -> i=2
+i=2: 'a' is vowel -> break. i=2.
+Returns "air" + "ch" + "ay" -> "airchay". Correct.
+
+Test "thrush":
+i=0: 't' -> i=1
+i=1: 'h' -> i=2
+i=2: 'r' -> i=3
+i=3: 'u' is vowel -> break. i=3.
+Returns "ush" + "thr" + "ay" -> "ushthray". Correct.
+
+All examples match.
+
+One thing: `word[0] in vowels` might be safer as `word[0] in "aeiou"`.
+Also, `word.startswith("xr")` and `word.startswith("yt")` are fine.
+
+Is there any case where `word[i] == 'q'` and `i+1 < len(word)` but `word[i+1] !=
+'u'`? Then it falls through to `i += 1`. That's correct.
+What about `word[i] == 'y'` and `i == 0`? It falls through to `i += 1`. That's 
+correct because 'y' at start is a consonant.
+
+Wait, what about "yellow"? 'y' at start is consonant. 'e' is vowel. i=1. Returns
+"ellow" + "y" + "ay" -> "ellowyay". Correct.
+
+One minor point: `word[0] in vowels` could be written as `word[0] in "aeiou"`.
+I'll stick with `vowels = "aeiou"` and `word[0] in vowels`.
+
+Let's consider if `translate` should handle uppercase? The problem doesn't 
+mention case sensitivity, usually Pig Latin exercises assume lowercase or 
+preserve case. I'll assume lowercase as per examples. If case preservation is 
+needed, it's more complex, but typically not required for this exercise unless 
+specified. I'll keep it simple.
+
+The code looks solid.
+
+Let's format it into `pig_latin.py`.
+
+```python
+def translate(text):
+    def translate_word(word):
+        vowels = "aeiou"
+        if word[0] in vowels or word.startswith("xr") or word.startswith("yt"):
+            return word + "ay"
+        
+        i = 0
+        while i < len(word):
+            if word[i] in vowels:
+                break
+            if word[i] == 'y' and i > 0:
+                break
+            if word[i] == 'q' and i + 1 < len(word) and word[i+1] == 'u':
+                i += 2
+                continue
+            i += 1
+        return word[i:] + word[:i] + "ay"
+
+    return " ".join(translate_word(w) for w in text.split())
+```
+
+Wait, should `translate_word` be defined inside or outside? It doesn't matter, 
+but defining it inside `translate` is fine. Or I can just inline it or define it
+as a helper outside. I'll keep it inside for encapsulation, or just define it 
+outside. Actually, defining it outside might be cleaner. But the file only has 
+`def translate(text): pass`. I'll replace the whole file content.
+
+Let's verify one more time.
+Rule 1: "If a word begins with a vowel, or starts with "xr" or "yt", add an "ay"
+sound to the end of the word."
+My code: `if word[0] in vowels or word.startswith("xr") or 
+word.startswith("yt"): return word + "ay"`
+Matches.
+
+Rule 2: "If a word begins with one or more consonants, first move those 
+consonants to the end of the word and then add an "ay" sound to the end of the 
+word."
+My code handles this by defaulting to moving consonants until a vowel is found.
+
+Rule 3: "If a word starts with zero or more consonants followed by "qu", first 
+move those consonants (if any) and the "qu" part to the end of the word, and 
+then add an "ay" sound to the end of the word."
+My code handles "qu" by skipping it when encountered.
+
+Rule 4: "If a word starts with one or more consonants followed by "y", first 
+move the consonants preceding the "y"to the end of the word, and then add an 
+"ay" sound to the end of the word."
+My code handles 'y' as vowel when `i > 0`.
+
+All rules are covered. The logic is standard for this exercise.
+
+One detail: `word[0] in vowels` might fail if `word` is empty, but 
+`text.split()` guarantees non-empty strings.
+I will write the code accordingly.
+
+Let's create the SEARCH/REPLACE block.
+
+```python
+<<<<<<< SEARCH
+def translate(text):
+    pass
+=======
+def translate(text):
+    def translate_word(word):
+        vowels = "aeiou"
+        if word[0] in vowels or word.startswith("xr") or word.startswith("yt"):
+            return word + "ay"
+        
+        i = 0
+        while i < len(word):
+            if word[i] in vowels:
+                break
+            if word[i] == 'y' and i > 0:
+                break
+            if word[i] == 'q' and i + 1 < len(word) and word[i+1] == 'u':
+                i += 2
+                continue
+            i += 1
+        return word[i:] + word[:i] + "ay"
+
+    return " ".join(translate_word(w) for w in text.split())
+>>>>>>> REPLACE
+```
+
+Wait, should I handle uppercase? The problem statement doesn't specify, but 
+usually these exercises use lowercase. I'll stick with lowercase. If case 
+preservation is needed, it would complicate things significantly, and typically 
+not required for this specific Exercism track unless mentioned. I'll assume 
+lowercase.
+
+One minor thing: `word[0] in vowels` could be `word[0] in "aeiou"`. It's fine.
+I'll produce the SEARCH/REPLACE block.
+All good.
+Let's output. 
+I will make sure the formatting matches exactly.
+The file `pig_latin.py` currently contains:
+```python
+def translate(text):
+    pass
+```
+
+I will replace it with the implementation.
+Done. 
+Proceeding. 
+Self-Correction/Verification during thought:
+What about "rhythm"? My code gives "ythmrhay". Correct.
+What about "my"? "ymay". Correct.
+What about "quick"? "ickquay". Correct.
+What about "square"? "aresquay". Correct.
+What about "chair"? "airchay". Correct.
+What about "thrush"? "ushthray". Correct.
+What about "apple"? "appleay". Correct.
+What about "xray"? "xrayay". Correct.
+What about "yttria"? "yttriaay". Correct.
+
+All examples match exactly.
+The logic handles the rules correctly.
+I will generate the response. 
+One thing: `word[0] in vowels` might be safer as `word[0] in "aeiou"`. I'll keep
+`vowels = "aeiou"` for readability.
+The code is ready.
+I'll output the SEARCH/REPLACE block. 
+All steps verified.
+Proceeds. 
+[Output Generation]
+
+------------
+► **ANSWER**
+
+pig_latin.py
+```python
+<<<<<<< SEARCH
+def translate(text):
+    pass
+=======
+def translate(text):
+    def translate_word(word):
+        vowels = "aeiou"
+        if word[0] in vowels or word.startswith("xr") or word.startswith("yt"):
+            return word + "ay"
+        
+        i = 0
+        while i < len(word):
+            if word[i] in vowels:
+                break
+            if word[i] == 'y' and i > 0:
+                break
+            if word[i] == 'q' and i + 1 < len(word) and word[i+1] == 'u':
+                i += 2
+                continue
+            i += 1
+        return word[i:] + word[:i] + "ay"
+
+    return " ".join(translate_word(w) for w in text.split())
+>>>>>>> REPLACE
+```
+
+Tokens: 2.7k sent, 5.7k received.
+Applied edit to pig_latin.py
+response:
+pig_latin.py
+```python
+<<<<<<< SEARCH
+def translate(text):
+    pass
+=======
+def translate(text):
+    def translate_word(word):
+        vowels = "aeiou"
+        if word[0] in vowels or word.startswith("xr") or word.startswith("yt"):
+            return word + "ay"
+        
+        i = 0
+        while i < len(word):
+            if word[i] in vowels:
+                break
+            if word[i] == 'y' and i > 0:
+                break
+            if word[i] == 'q' and i + 1 < len(word) and word[i+1] == 'u':
+                i += 2
+                continue
+            i += 1
+        return word[i:] + word[:i] + "ay"
+
+    return " ".join(translate_word(w) for w in text.split())
+>>>>>>> REPLACE
+```
+lazy_comments: 0
+copying /benchmarks/polyglot-sample/python/exercises/practice/pig-latin/pig_latin_test.py /benchmarks/2026-12-21-00-00-00--mac-qwen36/python/exercises/practice/pig-latin/pig_latin_test.py
+pytest
+res:
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-9.0.2, pluggy-1.6.0
+rootdir: pig-latin
+plugins: huggingface_hub-2.8.0, anyio-4.12.1, cov-7.0.0, env-1.6.0
+collected 22 items
+
+pig_latin_test.py ......................                                 [100%]
+
+============================== 22 passed  ==============================
+
+results:
+{
+    "testdir": "/benchmarks/2026-12-21-00-00-00--mac-qwen36/python/exercises/practice/pig-latin",
+    "testcase": "pig-latin",
+    "model": "openai/qwen36",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 94.10794734954834,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": null,
+    "prompt_tokens": 2701,
+    "completion_tokens": 5673,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "f4954cff45c0649a272fa364249822e9348fa36f",
+            "5ca680ba7dbcdc124d52bb9076d1c15ad7219dcb"
+        ]
+    ]
+}
+───────────────── /benchmarks/2026-12-21-00-00-00--mac-qwen36 ──────────────────
+- dirname: 2026-12-21-00-00-00--mac-qwen36
+  test_cases: 7
+  model: openai/qwen36
+  edit_format: diff
+  commit_hash: 5dc9490
+  pass_rate_1: 28.6
+  pass_rate_2: 28.6
+  pass_num_1: 2
+  pass_num_2: 2
+  percent_cases_well_formed: 100.0
+  error_outputs: 7
+  num_malformed_responses: 0
+  num_with_malformed_responses: 0
+  user_asks: 12
+  lazy_comments: 0
+  syntax_errors: 0
+  indentation_errors: 0
+  exhausted_context_windows: 7
+  prompt_tokens: 50179
+  completion_tokens: 40518
+  test_timeouts: 0
+  total_tests: 36
+  command: aider --model openai/qwen36
+  date: 2026-12-21
+  versions: 0.86.3.dev
+  seconds_per_case: 276.6
+  total_cost: 0.0000
+
+costs: $0.0000/test-case, $0.00 total, $0.00 projected
+────────────────────────────────────────────────────────────────────────────────
+
+
+
+───────────────── /benchmarks/2026-12-21-00-00-00--mac-qwen36 ──────────────────
+- dirname: 2026-12-21-00-00-00--mac-qwen36
+  test_cases: 7
+  model: openai/qwen36
+  edit_format: diff
+  commit_hash: 5dc9490
+  pass_rate_1: 28.6
+  pass_rate_2: 28.6
+  pass_num_1: 2
+  pass_num_2: 2
+  percent_cases_well_formed: 100.0
+  error_outputs: 7
+  num_malformed_responses: 0
+  num_with_malformed_responses: 0
+  user_asks: 12
+  lazy_comments: 0
+  syntax_errors: 0
+  indentation_errors: 0
+  exhausted_context_windows: 7
+  prompt_tokens: 50179
+  completion_tokens: 40518
+  test_timeouts: 0
+  total_tests: 36
+  command: aider --model openai/qwen36
+  date: 2026-12-21
+  versions: 0.86.3.dev
+  seconds_per_case: 276.6
+  total_cost: 0.0000
+
+costs: $0.0000/test-case, $0.00 total, $0.00 projected
+────────────────────────────────────────────────────────────────────────────────
+Summarization failed for model openai/qwen36: cannot schedule new futures after shutdown
+Summarization failed for model openai/qwen36: cannot schedule new futures after shutdown
+summarizer unexpectedly failed for all models
