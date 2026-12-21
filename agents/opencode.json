@@ -1,0 +1,100 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agents": {
+    "readonly": {
+      "description": "Reads and explains only: no shell, no edits, no web, no subagents",
+      "mode": "primary",
+      "permissions": [
+        { "action": "*", "resource": "*", "effect": "deny" },
+        { "action": "read", "resource": "*", "effect": "allow" },
+        { "action": "glob", "resource": "*", "effect": "allow" },
+        { "action": "grep", "resource": "*", "effect": "allow" },
+        { "action": "list", "resource": "*", "effect": "allow" },
+        { "action": "read", "resource": "*.env", "effect": "deny" },
+        { "action": "read", "resource": "*.env.*", "effect": "deny" }
+      ]
+    }
+  },
+  "providers": {
+    "llamacpp": {
+      "package": "@opencode/ai/providers/openai-compatible",
+      "name": "Local server on this Mac",
+      "settings": {
+        "baseURL": "http://127.0.0.1:8081/v1",
+        "apiKey": "none"
+      },
+      "models": {
+        "qwen36": {
+          "name": "Qwen3.6-35B-A3B UD-Q2_K_XL (local, Splash)",
+          "type": "chat",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ],
+            "reasoning": {
+              "supported": true,
+              "effort": [
+                "low",
+                "medium",
+                "high"
+              ],
+              "toggle": true
+            }
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content"
+          },
+          "limit": {
+            "context": 131072,
+            "input": 122880,
+            "output": 8192
+          }
+        }
+      }
+    },
+    "gamingpc": {
+      "package": "@opencode/ai/providers/openai-compatible",
+      "name": "Gaming PC (llama.cpp)",
+      "settings": {
+        "baseURL": "http://gamingpc.local:8081/v1",
+        "apiKey": "{file:~/.config/llm-evals/pc.key}"
+      },
+      "models": {
+        "ornith-1.5-9b": {
+          "name": "Ornith-1.5-9B Q4_K_M (gamingpc, llama.cpp)",
+          "type": "chat",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ],
+            "reasoning": {
+              "supported": true,
+              "effort": [
+                "low",
+                "medium",
+                "high"
+              ],
+              "toggle": true
+            }
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content"
+          },
+          "limit": {
+            "context": 32768,
+            "input": 24576,
+            "output": 8192
+          }
+        }
+      }
+    }
+  }
+}

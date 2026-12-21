@@ -79,6 +79,32 @@ Caveats:
 - Not counted as unintended: test files the harness rewrites itself (Aider and `npm-test.sh` un-skip tests), the C++ `CMakeLists.txt`
   that broke because of the task folder name, and build output.
 
+## Using the models as Claude Code subagents
+
+`agents/` has two [Claude Code subagents](https://code.claude.com/docs/en/sub-agents) that hand a task to a local model
+through `opencode run` and return a short summary. Claude stays the main model; a small Haiku relay does the hand-over,
+so the brief and the summary still go to Anthropic.
+
+| Agent | Model | Use it for |
+|---|---|---|
+| `local-qwen` | Qwen3.6-35B-A3B on the Mac | small self-contained tasks, including code changes when the brief allows them |
+| `local-ornith` | Ornith-1.5-9B on the PC | read-only: find, explain, summarise |
+
+Setup:
+
+1. Copy `agents/local-*.md` to `~/.claude/agents/`.
+2. Merge `agents/opencode.json` into `~/.config/opencode/opencode.json`. Adjust the server addresses, the model names
+   and the path of the PC's API key file. If you change the PC's address, change it in `local-ornith.md` too.
+3. Start the model servers yourself; the agents only check that they answer.
+4. Ask for an agent by name: "use local-ornith to explain how proxy.py works".
+
+Give each machine one task at a time and check the result.
+
+Read-only tasks use the OpenCode agent `readonly` from that config. OpenCode's own `plan` agent (2.5.1) blocks the edit
+tool but still allows shell commands: asked to create a file, Ornith did it with `printf > file`. With `readonly` it could not.
+
+These agents were only tried on a few small tasks. The benchmark results above come from OpenCode without the Claude relay.
+
 ## What's here
 
 ```
@@ -89,6 +115,7 @@ bin/report.py     builds runs/REPORT.md and runs/report.json from the run folder
 bin/chart.py      draws docs/results-*.svg: python3 bin/chart.py runs/report.json docs
 bin/run-mac.sh    the overnight Mac run (uses an `llm switch|stop` helper to start models; replace with your own)
 bin/run-pc.sh     the overnight PC run; pcllama, pcstrata and winps start servers on Windows over ssh
+agents/           Claude Code subagents for the local models, and the OpenCode config they need
 docker/Dockerfile sandbox image: Aider's benchmark image + EvalPlus + OpenCode 2.5.1
 data/             sample.json (which exercises), the Polyglot sample, HumanEval+ prompts
 runs/             raw results per setup: tasks, every request through the proxy, monitor samples,
